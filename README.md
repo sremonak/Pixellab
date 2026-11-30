@@ -1,6 +1,8 @@
-# PixelLab (v2.2.0) — Decompiled Source & Reverse Engineering Workspace
+# PixelCraft Studio (Standalone Open-Source APK) & Reverse Engineering Workspace
 
-Google Drive থেকে ডাউনলোড করা **PixelLab (`com.imaginstudio.imagetools.pixellab` v2.2.0, build `2026102001`)** APK ফাইলটির সম্পূর্ণ রিভার্স ইঞ্জিনিয়ারিং, আন-অবফাসকেটেড Java সোর্স কোড, Dalvik Smali ডিসঅ্যাসেম্বলি, ডিকোড করা XML রিসোর্স, বিল্ট-ইন অ্যাসেট এবং `.plp`/`.plab` ফরম্যাট ইন্সপেক্টর টুল এই রিপোজিটরিতে সুসংগঠিতভাবে সাজানো হয়েছে।
+এই রিপোজিটরিতে দুটি সম্পূর্ণ অংশ সুসংগঠিতভাবে যুক্ত করা হয়েছে:
+1. **[`android-app/`](android-app/README.md) — PixelCraft Studio (`com.sremonak.pixelcraft` v1.0.0):** সম্পূর্ণ স্ক্র্যাচ থেকে **১০০% মৌলিক ক্লিন-রুম Java কোড (`7,590` LOC)** এবং **SIL Open Font License (OFL) ফন্ট** দিয়ে তৈরি বিজ্ঞাপনমুক্ত স্ট্যান্ডঅ্যালোন অ্যান্ড্রয়েড ৩ডি টেক্সট, পোস্টার ও গ্রাফিক ডিজাইন অ্যাপ + সাইনড ইনস্টলযোগ্য APK ([`android-app/release/PixelCraft-Studio-v1.0.0.apk`](android-app/release/PixelCraft-Studio-v1.0.0.apk))।
+2. **`decompiled/`, `docs/`, `analysis/`, `tools/` — Reverse Engineering Reference:** Google Drive থেকে ডাউনলোড করা **PixelLab (`com.imaginstudio.imagetools.pixellab` v2.2.0, build `2026102001`)** APK ফাইলটির সম্পূর্ণ রিভার্স ইঞ্জিনিয়ারিং, আন-অবফাসকেটেড Java সোর্স কোড, Dalvik Smali ডিসঅ্যাসেম্বলি, ডিকোড করা XML রিসোর্স এবং `.plp`/`.plab` ফরম্যাট ইন্সপেক্টর টুল।
 
 ---
 
@@ -16,6 +18,12 @@ Google Drive থেকে ডাউনলোড করা **PixelLab (`com.imagi
 
 ```text
 Pixellab/
+├── android-app/                          # ১০০% মৌলিক ক্লিন-রুম Android 3D Text & Graphic Studio প্রজেক্ট
+│   ├── README.md                         # PixelCraft Studio ফিচার তালিকা ও বিল্ড গাইড
+│   ├── build_apk.py                      # অফলাইন স্ট্যান্ডঅ্যালোন APK কম্পাইলার ও v2/v3 সাইনিং স্ক্রিপ্ট
+│   ├── release/
+│   │   └── PixelCraft-Studio-v1.0.0.apk  # সরাসরি ফোনে ইনস্টলযোগ্য সাইনড Android APK (v1.0.0)
+│   └── app/src/main/                     # ১৯টি Java মডিউল (৭,৫৯০ LOC), ৭টি OFL ফন্ট (বাংলাসহ) ও XML রিসোর্স
 ├── google_drive/                         # Google Drive থেকে ডাউনলোড করা মূল APK ফাইল (.gitignore দ্বারা গিট থেকে বাদ)
 ├── decompiled/
 │   ├── AndroidManifest.xml               # সম্পূর্ণ ডিকোড করা ম্যানিফেস্ট ফাইল
