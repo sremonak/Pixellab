@@ -22,7 +22,6 @@ import android.text.TextPaint;
 
 import com.sremonak.pixelcraft.core.document.TextLayer;
 
-import java.text.BreakIterator;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -398,25 +397,55 @@ public final class TypographyRenderer {
     }
 
     /**
-     * Uses ICU/Java BreakIterator character boundaries so Bengali base consonants + dependent matras/conjuncts
-     * stay intact as single visual aksharas when stacked vertically!
+     * Deterministic Unicode Extended Grapheme + Indic Akshara cluster segmenter (API 24–35+ & JVM consistent).
+     * Keeps Bengali/Indic base consonants, dependent vowel matras (Mc/Mn), anusvara/chandrabindu,
+     * Juktakkhor conjuncts (Virama/Hasanta + consonant), and ZWJ sequences intact as single visual aksharas.
      */
     public static String toGraphemeVerticalString(String input) {
-        BreakIterator bi = BreakIterator.getCharacterInstance();
-        bi.setText(input);
-        List<String> clusters = new ArrayList<>();
-        int start = bi.first();
-        for (int end = bi.next(); end != BreakIterator.DONE; start = end, end = bi.next()) {
-            String cluster = input.substring(start, end);
-            if (!"\n".equals(cluster) && !"\r".equals(cluster)) {
-                clusters.add(cluster);
+        if (input == null || input.isEmpty()) return "";
+        List<StringBuilder> clusters = new ArrayList<>();
+        boolean glueNext = false;
+        int i = 0;
+        final int len = input.length();
+        while (i < len) {
+            int cp = input.codePointAt(i);
+            i += Character.charCount(cp);
+            if (cp == '\r' || cp == '\n') {
+                glueNext = false;
+                continue;
             }
+            int type = Character.getType(cp);
+            boolean isCombiningOrModifier =
+                    type == Character.NON_SPACING_MARK
+                    || type == Character.COMBINING_SPACING_MARK
+                    || type == Character.ENCLOSING_MARK
+                    || type == Character.FORMAT
+                    || (cp >= 0xFE00 && cp <= 0xFE0F)
+                    || (cp >= 0x1F3FB && cp <= 0x1F3FF);
+
+            if (!clusters.isEmpty() && (isCombiningOrModifier || glueNext)) {
+                clusters.get(clusters.size() - 1).appendCodePoint(cp);
+            } else {
+                StringBuilder sb = new StringBuilder();
+                sb.appendCodePoint(cp);
+                clusters.add(sb);
+            }
+            glueNext = isIndicViramaOrZwj(cp);
         }
-        StringBuilder sb = new StringBuilder();
-        for (int i = 0; i < clusters.size(); i++) {
-            if (i > 0) sb.append('\n');
-            sb.append(clusters.get(i));
+
+        StringBuilder out = new StringBuilder();
+        for (int idx = 0; idx < clusters.size(); idx++) {
+            if (idx > 0) out.append('\n');
+            out.append(clusters.get(idx));
         }
-        return sb.toString();
+        return out.toString();
+    }
+
+    private static boolean isIndicViramaOrZwj(int cp) {
+        // ZWJ + Bengali (09CD), Devanagari (094D), Gurmukhi (0A4D), Gujarati (0ACD),
+        // Odia (0B4D), Tamil (0BCD), Telugu (0C4D), Kannada (0CCD), Malayalam (0D4D)
+        return cp == 0x200D
+                || cp == 0x09CD || cp == 0x094D || cp == 0x0A4D || cp == 0x0ACD
+                || cp == 0x0B4D || cp == 0x0BCD || cp == 0x0C4D || cp == 0x0CCD || cp == 0x0D4D;
     }
 }

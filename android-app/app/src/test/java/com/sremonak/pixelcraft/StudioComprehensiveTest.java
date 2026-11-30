@@ -226,9 +226,13 @@ public class StudioComprehensiveTest {
             bm.recycle();
         }
 
-        // Verify Grapheme-safe Vertical Stacking keeps Bangla base + vowel matra cluster intact!
-        String stacked = TypographyRenderer.toGraphemeVerticalString("কী");
-        assertFalse("Bangla base consonant ক and matra ী must NOT be split by newline", stacked.contains("\n"));
+        // Verify Grapheme + Indic Akshara Vertical Stacking keeps Bangla matras & Juktakkhor conjuncts intact!
+        String stackedMatra = TypographyRenderer.toGraphemeVerticalString("কী");
+        assertFalse("Bangla base consonant ক and matra ী must NOT be split by newline", stackedMatra.contains("\n"));
+        String stackedConjunct = TypographyRenderer.toGraphemeVerticalString("স্ত্রী");
+        assertFalse("Bangla Juktakkhor conjunct স্ত্রী must stay intact as one orthographic syllable", stackedConjunct.contains("\n"));
+        String stackedWord = TypographyRenderer.toGraphemeVerticalString("বাংলা");
+        assertEquals("বাং\nলা", stackedWord);
     }
 
     @Test
