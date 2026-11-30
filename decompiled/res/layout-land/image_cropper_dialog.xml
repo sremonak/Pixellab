@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:background="#ffffff" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/bg_top_border" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ImageButton android:id="@id/crop_lock" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_lock" android:scaleType="centerInside" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/crop_rot_ccw" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_rot_ccw" android:scaleType="centerInside" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/crop_rot_cw" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_rot_cw" android:scaleType="centerInside" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/crop_circle" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_circle" android:scaleType="centerInside" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+        <include android:layout_gravity="center|top" android:layout_width="match_parent" android:layout_height="wrap_content" layout="@layout/cropdialog_topbar" />
+        <FrameLayout android:background="#080807" android:layout_width="match_parent" android:layout_height="match_parent">
+            <com.imaginstudio.imagetools.pixellab.Image.ImageCropPreview android:id="@id/cropper_preview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10.0dp" />
+            <com.imaginstudio.imagetools.pixellab.ZoomWidget android:id="@id/cropper_zoomWidget" android:layout_width="wrap_content" android:layout_height="wrap_content" />
+        </FrameLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <ScrollView android:background="#303030" android:layout_width="wrap_content" android:layout_height="match_parent" android:fillViewport="true">
+            <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/aspect_buttons_holder" android:layout_width="wrap_content" android:layout_height="match_parent" />
+        </ScrollView>
+        <LinearLayout android:orientation="vertical" android:background="@drawable/bg_top_border" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageButton android:id="@id/crop_all" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_all" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/crop_flip_h" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_flip_h" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/crop_flip_v" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_flip_v" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/crop_cancel" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_cancel" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/crop_ok" android:background="@drawable/crop_button" android:layout_width="45.0dp" android:layout_height="0.0dp" android:src="@drawable/crop_ok" android:scaleType="centerInside" android:layout_weight="1.0" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

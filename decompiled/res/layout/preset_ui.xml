@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <FrameLayout android:orientation="vertical" android:id="@id/preset_image_holder" android:clickable="true" android:layout_width="78.0dp" android:layout_height="78.0dp" android:foreground="@drawable/preset_bg_hl" android:foregroundGravity="fill">
+        <ImageView android:layout_gravity="center" android:id="@id/preset_imageShow" android:background="@drawable/preset_bg_bm" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:cropToPadding="false" />
+        <View android:id="@id/preset_highlight_holder" android:background="@drawable/preset_bg_inshadow" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageButton android:layout_gravity="center" android:id="@id/preset_clickable" android:background="@drawable/preset_ui_selected" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <ImageButton android:layout_gravity="right|bottom" android:id="@id/preset_delete" android:background="@drawable/flat_black" android:padding="2.0dp" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/object_delete_18" android:scaleType="centerCrop" android:alpha="0.7" />
+        <ImageButton android:layout_gravity="right|top" android:id="@id/preset_share" android:background="@drawable/flat_black" android:padding="2.0dp" android:visibility="gone" android:layout_width="20.0dp" android:layout_height="20.0dp" android:src="@drawable/ic_share" android:scaleType="centerCrop" android:alpha="0.7" />
+    </FrameLayout>
+    <TextView android:textSize="14.0sp" android:textColor="#ffffff" android:ellipsize="end" android:gravity="center" android:id="@id/preset_label" android:background="@color/dsb_progress_color" android:padding="5.0dp" android:visibility="gone" android:layout_width="match_parent" android:layout_height="wrap_content" android:maxWidth="70.0dp" android:text="empty" android:maxLines="2" />
+</LinearLayout>

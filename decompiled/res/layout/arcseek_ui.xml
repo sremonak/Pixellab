@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:seekarc="http://schemas.android.com/apk/res-auto">
+    <view android:id="@id/seeker" android:padding="35.0dp" android:layout_width="100.0dp" android:layout_height="100.0dp" seekarc:clockwise="false" seekarc:max="360" seekarc:progress="0" seekarc:rotation="-90" seekarc:startAngle="0" seekarc:sweepAngle="360" seekarc:touchInside="true" class="com.imaginstudio.imagetools.pixellab.controls.widgets.SeekArc" />
+</LinearLayout>

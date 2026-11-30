@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/colorPane" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+        <FrameLayout android:id="@id/remCol_cHolder" android:layout_width="36.0dp" android:layout_height="36.0dp" />
+        <ImageButton android:id="@id/remCol_pick" android:background="@drawable/flat_blue_button_round" android:padding="7.0dp" android:layout_width="36.0dp" android:layout_height="36.0dp" android:layout_margin="3.0dp" android:src="@drawable/controls_color_picker" android:scaleType="centerInside" android:layout_weight="1.0" />
+    </LinearLayout>
+    <HorizontalScrollView android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageButton android:id="@id/remCol_add" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/add_object" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/remCol_remove" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/remove_object" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:layout_gravity="center" android:id="@id/remCol_prev" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/previous_object" android:scaleType="centerInside" android:layout_weight="1.0" />
+            <ImageButton android:id="@id/remCol_next" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/next_object" android:scaleType="centerInside" android:layout_weight="1.0" />
+        </LinearLayout>
+    </HorizontalScrollView>
+</LinearLayout>

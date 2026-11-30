@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.gridlayout.widget.GridLayout android:layout_gravity="center_horizontal" android:id="@id/effects_controls" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:alignmentMode="alignBounds" custom:columnCount="2" custom:columnOrderPreserved="false" custom:useDefaultMargins="true">
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_rotate" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="39" custom:optionIcon="@drawable/controls_effect_rotate" custom:optionText="@string/controls_rotate" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_vignette" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="40" custom:optionIcon="@drawable/controls_effect_vignette" custom:optionText="vignette" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_noise" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="41" custom:optionIcon="@drawable/controls_effect_noise" custom:optionText="@string/controls_noise" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_stripes" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="42" custom:optionIcon="@drawable/controls_effect_stripes" custom:optionText="@string/controls_stripes" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_brightness" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="53" custom:optionIcon="@drawable/controls_brightness" custom:optionText="@string/effect_brightness" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_contrast" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="54" custom:optionIcon="@drawable/controls_contrast" custom:optionText="@string/effect_contrast" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_hue" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="55" custom:optionIcon="@drawable/controls_hue" custom:optionText="@string/effect_hue" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_effect_saturation" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="56" custom:optionIcon="@drawable/controls_saturation" custom:optionText="@string/effect_saturation" />
+        </androidx.gridlayout.widget.GridLayout>
+    </ScrollView>
+</FrameLayout>

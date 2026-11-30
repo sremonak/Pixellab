@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <TextView android:textColor="#212121" android:gravity="center" android:id="@id/filepicker_title" android:background="#bdbdbd" android:visibility="gone" android:layout_width="match_parent" android:layout_height="40.0dp" android:text="Dialog title" />
+        <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="10.0dp">
+            <ImageButton android:id="@id/previous_dir_imagebutton" android:background="@drawable/transparent_round_button_style" android:layout_width="@dimen/prev_dir_width" android:layout_height="@dimen/prev_dir_width" android:src="@drawable/file_picker_back" android:scaleType="centerInside" />
+            <TextView android:textAppearance="?android:textAppearanceMedium" android:textSize="14.0sp" android:gravity="center_vertical" android:id="@id/current_dir_textview" android:layout_width="0.0dp" android:layout_height="wrap_content" android:layout_marginLeft="@dimen/current_dir_left_margin" android:text="sdcard" android:layout_weight="1.0" android:layout_toRightOf="@id/previous_dir_imagebutton" />
+        </LinearLayout>
+        <View android:background="#eeeeee" android:layout_width="match_parent" android:layout_height="1.0dp" />
+        <androidx.recyclerview.widget.RecyclerView android:id="@id/items_recyclerview" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="10.0dp" android:layout_weight="1.0" />
+        <FrameLayout android:orientation="horizontal" android:background="@drawable/flat_blue_button" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <Button android:textColor="#ffffff" android:id="@id/select_dir_button" android:background="@drawable/flat_blue_button" android:visibility="visible" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/select" android:stateListAnimator="@null" />
+            <TextView android:textColor="#ffffff" android:gravity="center" android:layout_gravity="end|center" android:id="@id/selected_files_count" android:background="@drawable/flat_black" android:paddingLeft="5.0dp" android:paddingRight="5.0dp" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_margin="5.0dp" android:text="0" />
+        </FrameLayout>
+    </LinearLayout>
+</RelativeLayout>

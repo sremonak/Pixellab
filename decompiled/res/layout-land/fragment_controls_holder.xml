@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.noScrollPager android:layout_gravity="left|bottom" android:id="@id/viewpager" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.scrollViewColored android:id="@id/horizontalScrollView7" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true" android:requiresFadingEdge="horizontal">
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:background="@drawable/tabs_bg_land" android:layout_width="wrap_content" android:layout_height="40.0dp">
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/themeTabButton" android:background="@drawable/tab_button" android:padding="0.0dp" android:layout_width="40.0dp" android:layout_height="@dimen/tabBarHeight" android:src="@drawable/themes" android:scaleType="centerInside" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/textTabButton" android:background="@drawable/tab_button" android:padding="0.0dp" android:layout_width="40.0dp" android:layout_height="@dimen/tabBarHeight" android:src="@drawable/text" android:scaleType="centerInside" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/shapeTabButton" android:background="@drawable/tab_button" android:padding="0.0dp" android:layout_width="40.0dp" android:layout_height="@dimen/tabBarHeight" android:src="@drawable/shapes" android:scaleType="centerInside" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/bgTabButton" android:background="@drawable/tab_button" android:padding="0.0dp" android:layout_width="40.0dp" android:layout_height="@dimen/tabBarHeight" android:src="@drawable/bg" android:scaleType="centerInside" />
+            </FrameLayout>
+            <FrameLayout android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0">
+                <ImageButton android:layout_gravity="center" android:id="@id/effectsTabButton" android:background="@drawable/tab_button" android:padding="0.0dp" android:layout_width="40.0dp" android:layout_height="@dimen/tabBarHeight" android:src="@drawable/effects" android:scaleType="centerInside" />
+            </FrameLayout>
+        </LinearLayout>
+    </com.imaginstudio.imagetools.pixellab.controls.widgets.scrollViewColored>
+</LinearLayout>

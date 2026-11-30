@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aspect_preset">
+        <item>Personalizado</item>
+        <item>Quadrado</item>
+        <item>Foto do Perfil (Quadrado)</item>
+        <item>Capa do YouTube</item>
+        <item>Miniatura do YouTube</item>
+        <item>Capa do Facebook</item>
+        <item>Foto de capa do Google plus</item>
+        <item>Tamanho para cabeçalho do Twitter</item>
+    </string-array>
+    <string-array name="gradient_types">
+        <item>linear horizontal</item>
+        <item>linear vertical</item>
+        <item>radial</item>
+    </string-array>
+    <string-array name="image_format">
+        <item>Jpg (Sem transparência)</item>
+        <item>png</item>
+    </string-array>
+    <string-array name="quality_presets">
+        <item>Padrão</item>
+        <item>Personalizado</item>
+        <item>Baixa</item>
+        <item>Média</item>
+        <item>Alta</item>
+        <item>Muito alta</item>
+        <item>Ultra</item>
+    </string-array>
+</resources>

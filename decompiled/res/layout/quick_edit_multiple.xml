@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.gridlayout.widget.GridLayout android:layout_gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:alignmentMode="alignBounds" custom:columnCount="2" custom:columnOrderPreserved="false" custom:useDefaultMargins="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="42.0dp" android:layout_height="42.0dp" custom:optionAction="68" custom:optionIcon="@drawable/quick_rotate" custom:optionIconOnly="true" custom:optionShapeSquare="true" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="42.0dp" android:layout_height="42.0dp" custom:optionAction="70" custom:optionIcon="@drawable/quick_relative_size" custom:optionIconOnly="true" custom:optionShapeSquare="true" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="42.0dp" android:layout_height="42.0dp" custom:optionAction="74" custom:optionIcon="@drawable/quick_relative_position" custom:optionIconOnly="true" custom:optionShapeSquare="true" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="42.0dp" android:layout_height="42.0dp" custom:optionAction="73" custom:optionIcon="@drawable/quick_position" custom:optionIconOnly="true" custom:optionShapeSquare="true" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="42.0dp" android:layout_height="32.0dp" custom:optionAction="72" custom:optionIcon="@drawable/controls_hide" custom:optionIconOnly="true" custom:optionShapeSquare="true" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="42.0dp" android:layout_height="32.0dp" custom:optionAction="71" custom:optionIcon="@drawable/controls_lock" custom:optionIconOnly="true" custom:optionShapeSquare="true" />
+</androidx.gridlayout.widget.GridLayout>

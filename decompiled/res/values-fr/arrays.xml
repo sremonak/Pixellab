@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="aspect_preset">
+        <item>Custom</item>
+        <item>Square</item>
+        <item>Profile Picture (square)</item>
+        <item>Youtube channel banner</item>
+        <item>Youtube thumbnail</item>
+        <item>Facebook cover art</item>
+        <item>Google Plus cover photo</item>
+        <item>Twitter header size</item>
+    </string-array>
+    <string-array name="gradient_types">
+        <item>horizontal linéaire</item>
+        <item>linéaire vertical</item>
+        <item>radial</item>
+    </string-array>
+    <string-array name="image_format">
+        <item>jpg (pas de transparence)</item>
+        <item>png</item>
+    </string-array>
+    <string-array name="quality_presets">
+        <item>défaut</item>
+        <item>personnalisé</item>
+        <item>faible</item>
+        <item>moyen</item>
+        <item>élevé</item>
+        <item>très élevé</item>
+        <item>ultra</item>
+    </string-array>
+</resources>

@@ -1,0 +1,521 @@
+{
+  "file_name": "com.imaginstudio.imagetools.pixellab_2.2.0-2026102001_minAPI23(nodpi)_apkmirror.com.apk",
+  "application_id": "com.imaginstudio.imagetools.pixellab",
+  "app_name": "PixelLab",
+  "version_name": "2.2.0",
+  "version_code": 2026102001,
+  "min_sdk": 23,
+  "target_sdk": 36,
+  "compile_sdk": 36,
+  "build_tools": {
+    "appMetadataVersion": "1.1",
+    "androidGradlePluginVersion": "8.10.1",
+    "git_commit_revision": "33bfa9eeafde84deaa81d2540e1a8fdf1616fbca",
+    "obfuscation": "None (ProGuard/R8 disabled on com.imaginstudio.imagetools.pixellab)",
+    "native_libraries": []
+  },
+  "signing_certificate": {
+    "v1_jar_signed": true,
+    "v2_apk_signed": true,
+    "v3_apk_signed": false,
+    "v4_apk_signed": false,
+    "subject_dn": "CN=Amine Moussaoui, OU=Mobile Apps, O=Amine, L=Casablanca, ST=Casablanca, C=ma",
+    "key_algorithm": "RSA",
+    "key_size_bits": 2048,
+    "cert_sha256": "525e0bf790143429743e243a1564971a42e2a342337640aae0a401ebd439410c",
+    "cert_sha1": "7d5550638e2416ddca782f571845de19f427c34f",
+    "cert_md5": "bb337c35f244bd8a025fd2fe9a380804",
+    "public_key_sha256": "841612579b8055aa0552193c2f51736af5b5463c835cf9605a1a61fd45420a14"
+  },
+  "hashes": {
+    "md5": "acae65dae040e7129b01b61439fc7f3d",
+    "sha1": "ebb4ab710b581735974bb1b39662693a284ddc95",
+    "sha256": "219437e01c0f09b79ddef01f3fa3107046c911c09859d9059b3f381debb09ce9",
+    "size_bytes": 30475483,
+    "size_mb": 29.06
+  },
+  "archive_summary": {
+    "total_entries": 2882,
+    "uncompressed_bytes": 50048573,
+    "uncompressed_mb": 47.73,
+    "dex_files": [
+      {
+        "name": "classes.dex",
+        "size_bytes": 8159832,
+        "dex_magic": "dex\n035"
+      },
+      {
+        "name": "classes2.dex",
+        "size_bytes": 3556,
+        "dex_magic": "dex\n035"
+      },
+      {
+        "name": "classes3.dex",
+        "size_bytes": 7956608,
+        "dex_magic": "dex\n035"
+      },
+      {
+        "name": "classes4.dex",
+        "size_bytes": 5142668,
+        "dex_magic": "dex\n035"
+      },
+      {
+        "name": "assets/audience_network.dex",
+        "size_bytes": 3167108,
+        "dex_magic": "dex\n035"
+      }
+    ],
+    "asset_breakdown": {
+      "audience_network.dex": 1,
+      "bg": 64,
+      "effects": 2,
+      "emojis": 105,
+      "fonts": 103,
+      "misc": 2,
+      "presets": 30,
+      "pro_stickers": 202,
+      "quotes": 8,
+      "stickers": 210,
+      "textstyles": 20
+    }
+  },
+  "manifest": {
+    "package": "com.imaginstudio.imagetools.pixellab",
+    "compileSdkVersion": "36",
+    "compileSdkVersionCodename": "16",
+    "application_flags": {
+      "allowBackup": "true",
+      "largeHeap": "true",
+      "extractNativeLibs": "false",
+      "requestLegacyExternalStorage": "true",
+      "preserveLegacyExternalStorage": "true",
+      "networkSecurityConfig": "@xml/network_security_config"
+    },
+    "uses_permissions": [
+      "android.permission.WRITE_EXTERNAL_STORAGE",
+      "android.permission.INTERNET",
+      "android.permission.ACCESS_NETWORK_STATE",
+      "com.android.vending.BILLING",
+      "com.android.vending.CHECK_LICENSE",
+      "com.google.android.gms.permission.AD_ID",
+      "android.permission.ACCESS_ADSERVICES_AD_ID",
+      "android.permission.ACCESS_ADSERVICES_ATTRIBUTION",
+      "android.permission.ACCESS_ADSERVICES_TOPICS",
+      "android.permission.WAKE_LOCK",
+      "android.permission.FOREGROUND_SERVICE",
+      "com.applovin.array.apphub.permission.BIND_APPHUB_SERVICE",
+      "android.permission.ACCESS_WIFI_STATE",
+      "com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE",
+      "com.imaginstudio.imagetools.pixellab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+    ],
+    "custom_permissions": [
+      {
+        "name": "com.imaginstudio.imagetools.pixellab.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION",
+        "protectionLevel": "signature"
+      }
+    ],
+    "activities": [
+      {
+        "name": "com.imaginstudio.imagetools.pixellab.MainActivity",
+        "exported": "true",
+        "theme": "@style/Theme.AppCompat.Light.NoActionBar",
+        "intent_filters": [
+          {
+            "actions": [
+              "android.intent.action.MAIN"
+            ],
+            "categories": [
+              "android.intent.category.LAUNCHER"
+            ],
+            "mimeTypes": []
+          },
+          {
+            "actions": [
+              "android.intent.action.SEND",
+              "android.intent.action.EDIT",
+              "android.intent.action.VIEW"
+            ],
+            "categories": [
+              "android.intent.category.DEFAULT"
+            ],
+            "mimeTypes": [
+              "image/*"
+            ]
+          }
+        ]
+      },
+      {
+        "name": "com.imaginstudio.imagetools.pixellab.quotes_browser",
+        "exported": null,
+        "theme": "@style/Theme.AppCompat.Light.NoActionBar",
+        "intent_filters": []
+      },
+      {
+        "name": "com.google.android.gms.ads.AdActivity",
+        "exported": "false",
+        "theme": "@android:style/Theme.Translucent",
+        "intent_filters": []
+      },
+      {
+        "name": "com.android.billingclient.api.ProxyBillingActivity",
+        "exported": "false",
+        "theme": "@android:style/Theme.Translucent.NoTitleBar",
+        "intent_filters": []
+      },
+      {
+        "name": "com.android.billingclient.api.ProxyBillingActivityV2",
+        "exported": "false",
+        "theme": "@android:style/Theme.Translucent.NoTitleBar",
+        "intent_filters": []
+      },
+      {
+        "name": "com.gun0912.tedpermission.TedPermissionActivity",
+        "exported": null,
+        "theme": "@style/Theme.Transparent.Permission",
+        "intent_filters": []
+      },
+      {
+        "name": "com.google.android.gms.ads.OutOfContextTestingActivity",
+        "exported": "false",
+        "theme": null,
+        "intent_filters": []
+      },
+      {
+        "name": "com.google.android.gms.ads.NotificationHandlerActivity",
+        "exported": "false",
+        "theme": "@android:style/Theme.Translucent.NoTitleBar",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.adview.AppLovinFullscreenActivity",
+        "exported": "false",
+        "theme": null,
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.sdk.AppLovinWebViewActivity",
+        "exported": null,
+        "theme": null,
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.hybridAds.MaxHybridMRecAdActivity",
+        "exported": null,
+        "theme": null,
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.hybridAds.MaxHybridNativeAdActivity",
+        "exported": null,
+        "theme": null,
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerDetailActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerMultiAdActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerAdUnitsListActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerAdUnitDetailActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerTestLiveNetworkActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.applovin.mediation.MaxDebuggerTestModeNetworkActivity",
+        "exported": null,
+        "theme": "@style/com.applovin.mediation.MaxDebuggerActivity.Theme",
+        "intent_filters": []
+      },
+      {
+        "name": "com.google.android.gms.common.api.GoogleApiActivity",
+        "exported": "false",
+        "theme": "@android:style/Theme.Translucent.NoTitleBar",
+        "intent_filters": []
+      },
+      {
+        "name": "com.facebook.ads.AudienceNetworkActivity",
+        "exported": "false",
+        "theme": "@android:style/Theme.Translucent.NoTitleBar",
+        "intent_filters": []
+      }
+    ],
+    "services": [
+      {
+        "name": "com.google.firebase.components.ComponentDiscoveryService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.google.android.gms.ads.AdService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.SystemAlarmService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemjob.SystemJobService",
+        "exported": "true",
+        "permission": "android.permission.BIND_JOB_SERVICE"
+      },
+      {
+        "name": "androidx.work.impl.foreground.SystemForegroundService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.google.android.datatransport.runtime.backends.TransportBackendDiscovery",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService",
+        "exported": "false",
+        "permission": "android.permission.BIND_JOB_SERVICE"
+      },
+      {
+        "name": "com.applovin.impl.sdk.utils.AppKilledService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.applovin.impl.adview.activity.FullscreenAdService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.google.android.gms.measurement.AppMeasurementService",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.google.android.gms.measurement.AppMeasurementJobService",
+        "exported": "false",
+        "permission": "android.permission.BIND_JOB_SERVICE"
+      },
+      {
+        "name": "androidx.room.MultiInstanceInvalidationService",
+        "exported": "false",
+        "permission": null
+      }
+    ],
+    "receivers": [
+      {
+        "name": "androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.RescheduleReceiver",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "androidx.work.impl.diagnostics.DiagnosticsReceiver",
+        "exported": "true",
+        "permission": "android.permission.DUMP"
+      },
+      {
+        "name": "com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver",
+        "exported": "false",
+        "permission": null
+      },
+      {
+        "name": "com.google.android.gms.measurement.AppMeasurementReceiver",
+        "exported": "false",
+        "permission": null
+      }
+    ],
+    "providers": [
+      {
+        "name": "androidx.core.content.FileProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.fileprovider",
+        "exported": "false",
+        "grantUriPermissions": "true"
+      },
+      {
+        "name": "com.gun0912.tedpermission.provider.TedPermissionProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.tedpermissionprovider",
+        "exported": "false",
+        "grantUriPermissions": null
+      },
+      {
+        "name": "com.google.android.gms.ads.MobileAdsInitProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.mobileadsinitprovider",
+        "exported": "false",
+        "grantUriPermissions": null
+      },
+      {
+        "name": "androidx.startup.InitializationProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.androidx-startup",
+        "exported": "false",
+        "grantUriPermissions": null
+      },
+      {
+        "name": "com.google.firebase.provider.FirebaseInitProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.firebaseinitprovider",
+        "exported": "false",
+        "grantUriPermissions": null
+      },
+      {
+        "name": "com.applovin.sdk.AppLovinInitProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.applovininitprovider",
+        "exported": "false",
+        "grantUriPermissions": null
+      },
+      {
+        "name": "com.facebook.ads.AudienceNetworkContentProvider",
+        "authorities": "com.imaginstudio.imagetools.pixellab.AudienceNetworkContentProvider",
+        "exported": "false",
+        "grantUriPermissions": null
+      }
+    ],
+    "meta_data": {
+      "com.google.android.gms.ads.APPLICATION_ID": "ca-app-pub-4585203665014179~5968603633",
+      "io.fabric.ApiKey": "c0b5ef9fbebc9676f31fe6bcf1d0d73981e5cb74",
+      "com.google.android.play.billingclient.version": "8.0.0",
+      "com.google.android.gms.ads.flag.OPTIMIZE_AD_LOADING": "true",
+      "com.google.android.gms.ads.flag.OPTIMIZE_INITIALIZATION": "true",
+      "com.google.android.gms.version": "@integer/google_play_services_version"
+    }
+  },
+  "google_firebase_sdks": {
+    "billing": "8.0.0",
+    "firebase-analytics": "20.1.2",
+    "firebase-annotations": "16.0.0",
+    "firebase-common": "20.1.0",
+    "firebase-components": "17.0.0",
+    "firebase-crashlytics": "18.2.9",
+    "firebase-encoders": "17.0.0",
+    "firebase-encoders-json": "18.0.0",
+    "firebase-encoders-proto": "16.0.0",
+    "firebase-installations": "17.0.1",
+    "firebase-installations-interop": "17.0.1",
+    "firebase-measurement-connector": "19.0.0",
+    "play-services-ads": "24.9.0",
+    "play-services-ads-api": "24.9.0",
+    "play-services-ads-identifier": "18.0.0",
+    "play-services-appset": "16.0.1",
+    "play-services-base": "18.5.0",
+    "play-services-basement": "18.9.0",
+    "play-services-location": "19.0.0",
+    "play-services-measurement": "20.1.2",
+    "play-services-measurement-api": "20.1.2",
+    "play-services-measurement-base": "20.1.2",
+    "play-services-measurement-impl": "20.1.2",
+    "play-services-measurement-sdk": "20.1.2",
+    "play-services-measurement-sdk-api": "20.1.2",
+    "play-services-places-placereport": "17.0.0",
+    "play-services-stats": "17.0.2",
+    "play-services-tasks": "18.2.0",
+    "transport-api": "3.0.0",
+    "transport-backend-cct": "3.1.8",
+    "transport-runtime": "3.1.8",
+    "user-messaging-platform": "3.2.0"
+  },
+  "androidx_libraries": {
+    "androidx.activity_activity": "1.2.4",
+    "androidx.annotation_annotation-experimental": "1.4.1",
+    "androidx.appcompat_appcompat": "1.3.1",
+    "androidx.appcompat_appcompat-resources": "1.3.1",
+    "androidx.arch.core_core-runtime": "2.1.0",
+    "androidx.asynclayoutinflater_asynclayoutinflater": "1.0.0",
+    "androidx.browser_browser": "1.8.0",
+    "androidx.coordinatorlayout_coordinatorlayout": "1.0.0",
+    "androidx.core_core": "1.10.1",
+    "androidx.core_core-ktx": "1.10.1",
+    "androidx.cursoradapter_cursoradapter": "1.0.0",
+    "androidx.customview_customview": "1.0.0",
+    "androidx.datastore_datastore": "1.0.0",
+    "androidx.documentfile_documentfile": "1.0.0",
+    "androidx.drawerlayout_drawerlayout": "1.0.0",
+    "androidx.fragment_fragment": "1.3.6",
+    "androidx.gridlayout_gridlayout": "1.0.0",
+    "androidx.interpolator_interpolator": "1.0.0",
+    "androidx.legacy_legacy-support-core-ui": "1.0.0",
+    "androidx.legacy_legacy-support-core-utils": "1.0.0",
+    "androidx.legacy_legacy-support-v4": "1.0.0",
+    "androidx.lifecycle_lifecycle-livedata": "2.1.0",
+    "androidx.lifecycle_lifecycle-livedata-core": "2.3.1",
+    "androidx.lifecycle_lifecycle-runtime": "2.3.1",
+    "androidx.lifecycle_lifecycle-service": "2.1.0",
+    "androidx.lifecycle_lifecycle-viewmodel": "2.3.1",
+    "androidx.lifecycle_lifecycle-viewmodel-savedstate": "2.3.1",
+    "androidx.loader_loader": "1.0.0",
+    "androidx.localbroadcastmanager_localbroadcastmanager": "1.0.0",
+    "androidx.media_media": "1.0.0",
+    "androidx.print_print": "1.0.0",
+    "androidx.privacysandbox.ads_ads-adservices": "1.0.0-beta05",
+    "androidx.privacysandbox.ads_ads-adservices-java": "1.0.0-beta05",
+    "androidx.recyclerview_recyclerview": "1.2.1",
+    "androidx.room_room-runtime": "2.2.5",
+    "androidx.savedstate_savedstate": "1.1.0",
+    "androidx.slidingpanelayout_slidingpanelayout": "1.0.0",
+    "androidx.sqlite_sqlite": "2.1.0",
+    "androidx.sqlite_sqlite-framework": "2.1.0",
+    "androidx.startup_startup-runtime": "1.0.0",
+    "androidx.swiperefreshlayout_swiperefreshlayout": "1.0.0",
+    "androidx.tracing_tracing": "1.0.0",
+    "androidx.vectordrawable_vectordrawable": "1.1.0",
+    "androidx.vectordrawable_vectordrawable-animated": "1.1.0",
+    "androidx.versionedparcelable_versionedparcelable": "1.1.1",
+    "androidx.viewpager_viewpager": "1.0.0",
+    "androidx.webkit_webkit": "1.12.1",
+    "androidx.work_work-runtime": "2.7.1",
+    "kotlinx_coroutines_android": "1.8.0",
+    "kotlinx_coroutines_core": "1.8.0"
+  }
+}

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="#45000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/projects_browser_bg" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="26.0dp">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:background="#3575e0" android:layout_width="50.0dp" android:layout_height="match_parent">
+            <ImageButton android:id="@id/objectBrowser_open" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" android:scaleType="centerInside" app:srcCompat="@drawable/projects_plp" />
+            <ImageButton android:id="@id/objectBrowser_sort" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" android:scaleType="centerInside" app:srcCompat="@drawable/projects_sort" />
+            <ImageButton android:id="@id/objectBrowser_ok" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_done" />
+        </LinearLayout>
+        <ListView android:id="@id/InsertProjects" android:scrollbars="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginBottom="3.0dp" android:layout_weight="1.0" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <ProgressBar android:layout_gravity="top" android:id="@id/loading_progress" android:layout_width="match_parent" android:layout_height="wrap_content" android:indeterminate="true" style="@style/Base.Widget.AppCompat.ProgressBar.Horizontal" />
+    <ScrollView android:id="@id/ScrollView5" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/addingSpace" android:layout_width="match_parent" android:layout_height="match_parent" />
+    </ScrollView>
+</LinearLayout>

@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="vertical" android:id="@id/color_preview_layout" android:layout_width="match_parent" android:layout_height="wrap_content" />
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="5.0dp">
+        <TextView android:textColor="#ab47bc" android:id="@id/textViewHex1" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="10.0dp" android:text="Hex : " />
+        <TextView android:id="@id/textView21" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="#" />
+        <EditText android:gravity="center" android:id="@id/hexVal" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="FFFFFF" android:ems="10" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/acceptHex" android:background="@drawable/flat_clickable_button" android:padding="2.0dp" android:visibility="gone" android:layout_width="40.0dp" android:layout_height="32.0dp" android:layout_marginLeft="10.0dp" android:src="@drawable/done" android:scaleType="fitCenter" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+        <TextView android:textColor="#d50000" android:id="@id/textView18" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="red : " android:layout_weight="1.0" />
+        <EditText android:textColor="#de000000" android:gravity="center" android:id="@id/rValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="255" android:ems="10" android:inputType="number" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+        <TextView android:textColor="#689f38" android:id="@id/textView19" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="green : " android:layout_weight="1.0" />
+        <EditText android:textColor="#de000000" android:gravity="center" android:id="@id/gValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="255" android:ems="10" android:inputType="number" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_vertical" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="5.0dp">
+        <TextView android:textColor="#3949ab" android:id="@id/textView20" android:layout_width="0.0dp" android:layout_height="wrap_content" android:text="blue : " android:layout_weight="1.0" />
+        <EditText android:textColor="#de000000" android:gravity="center" android:id="@id/bValue" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="255" android:ems="10" android:inputType="number" />
+    </LinearLayout>
+</LinearLayout>

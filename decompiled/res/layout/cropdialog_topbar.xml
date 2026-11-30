@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:orientation="horizontal" android:background="#303030" android:layout_width="match_parent" android:layout_height="wrap_content" android:elevation="3.0dp"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <com.imaginstudio.imagetools.pixellab.controls.widgets.ZoomButton android:id="@id/cropper_zoomButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" android:layout_marginTop="3.0dp" android:layout_marginRight="4.0dp" android:layout_marginBottom="3.0dp" />
+        <androidx.appcompat.widget.AppCompatCheckBox android:theme="@style/Theme.AppCompat" android:id="@id/cropper_use_newdims" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="4.0dp" />
+        <TextView android:textColor="#ffffff" android:id="@id/newsize_indicator" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="6.0dp" android:text="1028x1028" />
+    </LinearLayout>
+</FrameLayout>

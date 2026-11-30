@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="79" custom:optionIcon="@drawable/browse_styles" custom:optionIconOnly="false" custom:optionShapeSquare="true" custom:optionText="@string/browse" />
+    <View android:layout_gravity="center" android:background="#14000000" android:layout_width="1.0dp" android:layout_height="45.0dp" android:layout_margin="4.0dp" />
+    <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="80" custom:optionIcon="@drawable/save_24" custom:optionIconOnly="false" custom:optionShapeSquare="true" custom:optionText="@string/action_save" />
+</LinearLayout>
