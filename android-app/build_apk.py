@@ -1,9 +1,8 @@
 #!/usr/bin/env python3
 """
-Standalone Clean-Room APK Builder for PixelCraft Studio (com.sremonak.pixelcraft)
-Compiles resources (aapt2), Java sources (javac 1.8), Dalvik bytecode (dx),
-4-byte aligns uncompressed entries (Android 11+ targetSdk 34 requirement),
-and signs with APK Signature Scheme v1 + v2 + v3 (apksigner).
+Standalone Clean-Room Offline APK Builder for PixelCraft Studio (com.sremonak.pixelcraft)
+Note: Primary CI/CD builds run via GitHub Actions (.github/workflows/build-apk.yml) using Gradle 8.9 + AGP 8.5.2.
+This script serves as a lightweight offline CLI fallback using aapt2 + javac + dx + apksigner.
 """
 
 import glob
@@ -38,6 +37,23 @@ def run(cmd):
     if res.returncode != 0:
         print(res.stderr, file=sys.stderr)
         sys.exit(res.returncode)
+
+
+def prepare_aapt2_manifest(src_manifest, dst_manifest):
+    with open(src_manifest, "r", encoding="utf-8") as f:
+        xml = f.read()
+    if 'package="' not in xml:
+        xml = xml.replace(
+            '<manifest xmlns:android="http://schemas.android.com/apk/res/android">',
+            '<manifest xmlns:android="http://schemas.android.com/apk/res/android"\n'
+            '    package="com.sremonak.pixelcraft"\n'
+            '    android:versionCode="100"\n'
+            '    android:versionName="1.0.0">\n'
+            '    <uses-sdk android:minSdkVersion="24" android:targetSdkVersion="34" />',
+            1,
+        )
+    with open(dst_manifest, "w", encoding="utf-8") as f:
+        f.write(xml)
 
 
 def create_4byte_aligned_apk(unsigned_apk, dex_path, aligned_apk):
@@ -78,7 +94,9 @@ def main():
 
     res_dir = os.path.join(APP_ROOT, "app/src/main/res")
     assets_dir = os.path.join(APP_ROOT, "app/src/main/assets")
-    manifest = os.path.join(APP_ROOT, "app/src/main/AndroidManifest.xml")
+    src_manifest = os.path.join(APP_ROOT, "app/src/main/AndroidManifest.xml")
+    merged_manifest = os.path.join(BUILD_TMP, "AndroidManifest.xml")
+    prepare_aapt2_manifest(src_manifest, merged_manifest)
     java_src_dir = os.path.join(APP_ROOT, "app/src/main/java")
 
     res_zip = os.path.join(BUILD_TMP, "res.zip")
@@ -87,24 +105,21 @@ def main():
     aligned_apk = os.path.join(BUILD_TMP, "aligned.apk")
     keystore = os.path.join(BUILD_TMP, "pixelcraft.keystore")
 
-    # 1. Compile & link Android resources + assets
     run([AAPT2, "compile", "--dir", res_dir, "-o", res_zip])
     run([
         AAPT2, "link",
         "-I", ANDROID_JAR,
-        "--manifest", manifest,
+        "--manifest", merged_manifest,
         "-A", assets_dir,
         "--java", os.path.join(BUILD_TMP, "gen"),
         "-o", unsigned_apk,
         res_zip,
     ])
 
-    # 2. Compile Java sources + generated R.java
     java_files = sorted(
         glob.glob(os.path.join(java_src_dir, "**/*.java"), recursive=True)
         + glob.glob(os.path.join(BUILD_TMP, "gen/**/*.java"), recursive=True)
     )
-    print(f"Compiling {len(java_files)} Java source files...")
     run([
         JAVA_BIN, "-cp", JAVAC_JAR, "com.sun.tools.javac.Main",
         "-bootclasspath", ANDROID_JAR,
@@ -113,7 +128,6 @@ def main():
         "-d", os.path.join(BUILD_TMP, "classes"),
     ] + java_files)
 
-    # 3. DEX compilation
     run([
         JAVA_BIN, "-jar", DX_JAR,
         "--dex", "--min-sdk-version=24",
@@ -121,10 +135,8 @@ def main():
         os.path.join(BUILD_TMP, "classes"),
     ])
 
-    # 4. 4-byte Zipalign packaging
     create_4byte_aligned_apk(unsigned_apk, dex_file, aligned_apk)
 
-    # 5. Generate signing keystore & sign (v1 + v2 + v3)
     run([
         KEYTOOL_BIN, "-genkeypair",
         "-keystore", keystore,
@@ -147,9 +159,7 @@ def main():
         aligned_apk,
     ])
 
-    # 6. Verify signature & badging
     run([JAVA_BIN, "-jar", APKSIGNER_JAR, "verify", "--verbose", FINAL_APK])
-    run([AAPT2, "dump", "badging", FINAL_APK])
     shutil.rmtree(BUILD_TMP, ignore_errors=True)
     print(f"\nSUCCESS! Built signed APK: {FINAL_APK} ({os.path.getsize(FINAL_APK):,} bytes)")
 

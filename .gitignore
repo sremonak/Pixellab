@@ -1,7 +1,18 @@
-# Raw APK binaries downloaded from Google Drive (kept locally in workspace, excluded from Git)
+# Raw third-party APK binaries downloaded locally for analysis
 google_drive/*.apk
 
-# Python / OS artifacts
+# Android Studio & Gradle build outputs
+android-app/.gradle/
+android-app/.idea/
+android-app/build/
+android-app/app/build/
+android-app/local.properties
+*.iml
+*.keystore
+*.jks
+
+# Python & OS temporary files
 __pycache__/
 *.py[cod]
 .DS_Store
+android-app/release/
