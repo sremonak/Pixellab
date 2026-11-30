@@ -45,7 +45,7 @@ jobs:
         uses: actions/checkout@v4
 
       - name: Set up JDK 17
-        uses: actions/setup-java@v4
+        uses: actions/setup-java@v5
         with:
           distribution: "temurin"
           java-version: "17"
@@ -122,19 +122,16 @@ jobs:
         run: |
           set -o pipefail
           if ! gradle testDebugUnitTest --no-daemon --stacktrace 2>&1 | tee gradle-test.log; then
-            echo "### Gradle Test Failure Tail" >> "$GITHUB_STEP_SUMMARY"
-            echo '```' >> "$GITHUB_STEP_SUMMARY"
-            tail -n 120 gradle-test.log >> "$GITHUB_STEP_SUMMARY"
-            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            python3 -c 's=open("gradle-test.log",errors="replace").read()[-3500:].replace("%","%25").replace("\r","%0D").replace("\n","%0A"); print("::error title=GradleTestFailure::"+s)'
             exit 1
           fi
-          echo "### Automated Unit & Robolectric Tests Passed" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload JUnit & Robolectric Test Reports
         if: always()
         uses: actions/upload-artifact@v4
         with:
           name: PixelCraft-Test-Reports-v${{ steps.meta.outputs.version_name }}
+          if-no-files-found: ignore
           path: |
             android-app/**/build/reports/tests/**
             android-app/**/build/test-results/**
@@ -143,10 +140,14 @@ jobs:
       - name: Build Debug & Signed Release APKs
         working-directory: android-app
         run: |
-          gradle assembleDebug assembleRelease \
+          set -o pipefail
+          if ! gradle assembleDebug assembleRelease \
             -PversionCode="${{ steps.meta.outputs.version_code }}" \
             -PversionName="${{ steps.meta.outputs.version_name }}" \
-            --no-daemon --stacktrace
+            --no-daemon --stacktrace 2>&1 | tee gradle-build.log; then
+            python3 -c 's=open("gradle-build.log",errors="replace").read()[-3500:].replace("%","%25").replace("\r","%0D").replace("\n","%0A"); print("::error title=GradleBuildFailure::"+s)'
+            exit 1
+          fi
 
       - name: Package & Verify Debug + Signed Release APKs
         run: |
