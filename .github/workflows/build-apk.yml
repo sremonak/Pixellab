@@ -120,7 +120,15 @@ jobs:
       - name: Run Multi-Module Automated Unit & Robolectric Tests
         working-directory: android-app
         run: |
-          gradle testDebugUnitTest --no-daemon --stacktrace
+          set -o pipefail
+          if ! gradle testDebugUnitTest --no-daemon --stacktrace 2>&1 | tee gradle-test.log; then
+            echo "### Gradle Test Failure Tail" >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            tail -n 120 gradle-test.log >> "$GITHUB_STEP_SUMMARY"
+            echo '```' >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
+          echo "### Automated Unit & Robolectric Tests Passed" >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload JUnit & Robolectric Test Reports
         if: always()
