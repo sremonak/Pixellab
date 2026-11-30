@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <manifest xmlns:android="http://schemas.android.com/apk/res/android">
 
+    <!-- Scoped legacy gallery fallback ONLY on Android 7-9 (API 24-28); zero network or tracking permissions! -->
     <uses-permission
         android:name="android.permission.WRITE_EXTERNAL_STORAGE"
         android:maxSdkVersion="28" />
@@ -18,8 +19,9 @@
         android:supportsRtl="true"
         android:theme="@style/StudioTheme">
 
+        <!-- Liquid Glass Studio Home Dashboard (Launcher) -->
         <activity
-            android:name=".MainActivity"
+            android:name=".feature.home.HomeDashboardActivity"
             android:configChanges="orientation|screenSize|keyboardHidden"
             android:exported="true"
             android:windowSoftInputMode="adjustPan">
@@ -27,6 +29,14 @@
                 <action android:name="android.intent.action.MAIN" />
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
+        </activity>
+
+        <!-- Unified Creative Studio Editor -->
+        <activity
+            android:name=".MainActivity"
+            android:configChanges="orientation|screenSize|keyboardHidden"
+            android:exported="true"
+            android:windowSoftInputMode="adjustPan">
             <intent-filter>
                 <action android:name="android.intent.action.SEND" />
                 <action android:name="android.intent.action.EDIT" />

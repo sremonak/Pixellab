@@ -1,4 +1,5 @@
-// Top-level Gradle build file for PixelCraft Studio (Open-Source Graphic & 3D Text Editor)
+// Top-level Gradle build configuration for PixelCraft Studio v2.0 Multi-Module Architecture
 plugins {
     id 'com.android.application' version '8.5.2' apply false
+    id 'com.android.library' version '8.5.2' apply false
 }

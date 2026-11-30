@@ -16,3 +16,9 @@ dependencyResolutionManagement {
 
 rootProject.name = "PixelCraftStudio"
 include(":app")
+include(":core:common")
+include(":core:designsystem")
+include(":core:document")
+include(":core:imageengine")
+include(":core:rendering")
+include(":core:storage")
