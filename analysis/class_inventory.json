@@ -1,0 +1,2140 @@
+{
+  "root_package": "com.imaginstudio.imagetools.pixellab",
+  "total_java_files": 183,
+  "non_synthetic_java_files": 146,
+  "synthetic_lambda_files": 37,
+  "total_lines_of_code": 46833,
+  "total_bytes": 2302813,
+  "modules": {
+    "GoogleTabStrip": {
+      "file_count": 2,
+      "non_synthetic_files": 2,
+      "total_lines": 346,
+      "total_bytes": 14036,
+      "files": [
+        {
+          "file": "GoogleTabStrip/SlidingTabLayout.java",
+          "lines": 219,
+          "bytes": 8383,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "SlidingTabLayout",
+            "TabColorizer",
+            "InternalViewPagerListener",
+            "TabClickListener"
+          ],
+          "method_count_approx": 15
+        },
+        {
+          "file": "GoogleTabStrip/SlidingTabStrip.java",
+          "lines": 127,
+          "bytes": 5653,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "SlidingTabStrip",
+            "SimpleTabColorizer"
+          ],
+          "method_count_approx": 8
+        }
+      ]
+    },
+    "Image": {
+      "file_count": 6,
+      "non_synthetic_files": 4,
+      "total_lines": 1366,
+      "total_bytes": 55394,
+      "files": [
+        {
+          "file": "Image/BackgroundImageHolder.java",
+          "lines": 310,
+          "bytes": 11664,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BackgroundImageHolder"
+          ],
+          "method_count_approx": 27
+        },
+        {
+          "file": "Image/CropInfo.java",
+          "lines": 61,
+          "bytes": 2380,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CropInfo"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "Image/ImageCropPreview.java",
+          "lines": 665,
+          "bytes": 25802,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImageCropPreview",
+            "OnCropPreviewAction",
+            "handlesToggle"
+          ],
+          "method_count_approx": 35
+        },
+        {
+          "file": "Image/ImageCropperDialog$$ExternalSyntheticLambda0.java",
+          "lines": 17,
+          "bytes": 629,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "ImageCropperDialog"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "Image/ImageCropperDialog$$ExternalSyntheticLambda1.java",
+          "lines": 17,
+          "bytes": 540,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "ImageCropperDialog"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "Image/ImageCropperDialog.java",
+          "lines": 296,
+          "bytes": 14379,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImageCropperDialog",
+            "OnCropEventListener"
+          ],
+          "method_count_approx": 21
+        }
+      ]
+    },
+    "ImageInfo": {
+      "file_count": 3,
+      "non_synthetic_files": 3,
+      "total_lines": 538,
+      "total_bytes": 17088,
+      "files": [
+        {
+          "file": "ImageInfo/CurrImage.java",
+          "lines": 314,
+          "bytes": 10453,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CurrImage",
+            "OnChangeListener"
+          ],
+          "method_count_approx": 36
+        },
+        {
+          "file": "ImageInfo/ImageSource.java",
+          "lines": 101,
+          "bytes": 3037,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImageSource",
+            "SourceType"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "ImageInfo/displayInfo.java",
+          "lines": 123,
+          "bytes": 3598,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "displayInfo"
+          ],
+          "method_count_approx": 19
+        }
+      ]
+    },
+    "ShapeObject": {
+      "file_count": 15,
+      "non_synthetic_files": 15,
+      "total_lines": 7295,
+      "total_bytes": 313628,
+      "files": [
+        {
+          "file": "ShapeObject/ArrowPanel.java",
+          "lines": 607,
+          "bytes": 27586,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ArrowPanel",
+            "ArrowHead1",
+            "OnArrowListener",
+            "ArrowHead",
+            "ArrowHead2",
+            "ArrowHead3",
+            "ArrowHead4",
+            "ArrowHead5",
+            "ArrowHead6",
+            "ArrowHead7"
+          ],
+          "method_count_approx": 47
+        },
+        {
+          "file": "ShapeObject/BezierPanel.java",
+          "lines": 725,
+          "bytes": 27562,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BezierPanel",
+            "BezierMode",
+            "OnBezierPanelAction",
+            "SelectedBezierAction"
+          ],
+          "method_count_approx": 62
+        },
+        {
+          "file": "ShapeObject/BmpPathMasks.java",
+          "lines": 77,
+          "bytes": 1971,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BmpPathMasks"
+          ],
+          "method_count_approx": 9
+        },
+        {
+          "file": "ShapeObject/BoundedShape.java",
+          "lines": 436,
+          "bytes": 21191,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BoundedShape",
+            "ShapeLabel",
+            "name",
+            "AnonymousClass1",
+            "handlesToggle"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "ShapeObject/ColorPickerTool.java",
+          "lines": 166,
+          "bytes": 7966,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ColorPickerTool"
+          ],
+          "method_count_approx": 9
+        },
+        {
+          "file": "ShapeObject/CustomPath.java",
+          "lines": 447,
+          "bytes": 16571,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CustomPath",
+            "OnPathChange",
+            "PathAction",
+            "ActionLineTo",
+            "ActionQuadTo",
+            "ActionCircle",
+            "ActionOval",
+            "ActionRect"
+          ],
+          "method_count_approx": 35
+        },
+        {
+          "file": "ShapeObject/DrawingPanel.java",
+          "lines": 317,
+          "bytes": 10206,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "DrawingPanel",
+            "PenType",
+            "drawing"
+          ],
+          "method_count_approx": 30
+        },
+        {
+          "file": "ShapeObject/DrawingPanelRenderer.java",
+          "lines": 115,
+          "bytes": 3931,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "DrawingPanelRenderer"
+          ],
+          "method_count_approx": 7
+        },
+        {
+          "file": "ShapeObject/EraserMask.java",
+          "lines": 103,
+          "bytes": 3207,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "EraserMask"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "ShapeObject/FillInfo.java",
+          "lines": 150,
+          "bytes": 5653,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "FillInfo"
+          ],
+          "method_count_approx": 20
+        },
+        {
+          "file": "ShapeObject/PerspectiveTool.java",
+          "lines": 220,
+          "bytes": 10691,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "PerspectiveTool",
+            "PerspectiveToolInterface"
+          ],
+          "method_count_approx": 12
+        },
+        {
+          "file": "ShapeObject/ShapeComponent.java",
+          "lines": 2497,
+          "bytes": 111991,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ShapeComponent",
+            "OnSelectEventListener_shape",
+            "OnShapeNotifyLayers",
+            "HandleBall",
+            "ColorTolerance"
+          ],
+          "method_count_approx": 198
+        },
+        {
+          "file": "ShapeObject/ShapesCreator.java",
+          "lines": 467,
+          "bytes": 21939,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ShapesCreator"
+          ],
+          "method_count_approx": 29
+        },
+        {
+          "file": "ShapeObject/ShapesCreatorRenderer.java",
+          "lines": 20,
+          "bytes": 743,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ShapesCreatorRenderer"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "ShapeObject/customBezier.java",
+          "lines": 948,
+          "bytes": 42420,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "customBezier",
+            "CubicAction",
+            "DragTarget",
+            "OnBezierListener",
+            "name",
+            "AnonymousClass7",
+            "cubicToElement",
+            "cubicToList"
+          ],
+          "method_count_approx": 73
+        }
+      ]
+    },
+    "TextObject": {
+      "file_count": 3,
+      "non_synthetic_files": 3,
+      "total_lines": 3563,
+      "total_bytes": 152089,
+      "files": [
+        {
+          "file": "TextObject/CustomTextView.java",
+          "lines": 904,
+          "bytes": 35007,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CustomTextView",
+            "onFinishDraw",
+            "CurveText"
+          ],
+          "method_count_approx": 64
+        },
+        {
+          "file": "TextObject/TextComponent.java",
+          "lines": 2614,
+          "bytes": 116107,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TextComponent",
+            "OnSelectEventListener",
+            "OnTextNotifyLayers"
+          ],
+          "method_count_approx": 232
+        },
+        {
+          "file": "TextObject/superCanvas.java",
+          "lines": 45,
+          "bytes": 975,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "superCanvas"
+          ],
+          "method_count_approx": 7
+        }
+      ]
+    },
+    "controls": {
+      "file_count": 30,
+      "non_synthetic_files": 10,
+      "total_lines": 6976,
+      "total_bytes": 514493,
+      "files": [
+        {
+          "file": "controls/BgTab.java",
+          "lines": 46,
+          "bytes": 1754,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BgTab"
+          ],
+          "method_count_approx": 4
+        },
+        {
+          "file": "controls/ControlsHolder.java",
+          "lines": 202,
+          "bytes": 8412,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ControlsHolder"
+          ],
+          "method_count_approx": 18
+        },
+        {
+          "file": "controls/EffectsTab.java",
+          "lines": 42,
+          "bytes": 1593,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "EffectsTab"
+          ],
+          "method_count_approx": 4
+        },
+        {
+          "file": "controls/SegmentedSelector.java",
+          "lines": 310,
+          "bytes": 11808,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "SegmentedSelector",
+            "OnSegmentedSelect",
+            "SegmentedItem"
+          ],
+          "method_count_approx": 21
+        },
+        {
+          "file": "controls/ShapesTab.java",
+          "lines": 62,
+          "bytes": 2721,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ShapesTab"
+          ],
+          "method_count_approx": 5
+        },
+        {
+          "file": "controls/TabsAdapter.java",
+          "lines": 24,
+          "bytes": 616,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TabsAdapter"
+          ],
+          "method_count_approx": 2
+        },
+        {
+          "file": "controls/TextTab.java",
+          "lines": 75,
+          "bytes": 2733,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TextTab"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "controls/ThemesTab.java",
+          "lines": 160,
+          "bytes": 6331,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ThemesTab"
+          ],
+          "method_count_approx": 14
+        },
+        {
+          "file": "controls/TopBar.java",
+          "lines": 24,
+          "bytes": 603,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TopBar"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda0.java",
+          "lines": 28,
+          "bytes": 1241,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda1.java",
+          "lines": 18,
+          "bytes": 694,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda10.java",
+          "lines": 17,
+          "bytes": 564,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda11.java",
+          "lines": 18,
+          "bytes": 609,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda12.java",
+          "lines": 37,
+          "bytes": 1758,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda13.java",
+          "lines": 37,
+          "bytes": 1758,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda14.java",
+          "lines": 37,
+          "bytes": 1758,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda15.java",
+          "lines": 37,
+          "bytes": 1758,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda16.java",
+          "lines": 23,
+          "bytes": 781,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda17.java",
+          "lines": 28,
+          "bytes": 1244,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda18.java",
+          "lines": 18,
+          "bytes": 609,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda19.java",
+          "lines": 20,
+          "bytes": 724,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda2.java",
+          "lines": 24,
+          "bytes": 1051,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda3.java",
+          "lines": 28,
+          "bytes": 1241,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda4.java",
+          "lines": 28,
+          "bytes": 1242,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda5.java",
+          "lines": 18,
+          "bytes": 712,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda6.java",
+          "lines": 28,
+          "bytes": 1242,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda7.java",
+          "lines": 28,
+          "bytes": 1242,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda8.java",
+          "lines": 18,
+          "bytes": 712,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand$$ExternalSyntheticLambda9.java",
+          "lines": 28,
+          "bytes": 1242,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/optionExpand.java",
+          "lines": 5513,
+          "bytes": 455740,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "optionExpand"
+          ],
+          "method_count_approx": 345
+        }
+      ]
+    },
+    "controls/SeekBar": {
+      "file_count": 1,
+      "non_synthetic_files": 1,
+      "total_lines": 805,
+      "total_bytes": 29828,
+      "files": [
+        {
+          "file": "controls/SeekBar/DiscreteSeekBar.java",
+          "lines": 805,
+          "bytes": 29828,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "DiscreteSeekBar",
+            "OnProgressChangeListener",
+            "name",
+            "CC",
+            "NumericTransformer",
+            "DefaultNumericTransformer",
+            "CustomState"
+          ],
+          "method_count_approx": 68
+        }
+      ]
+    },
+    "controls/SeekBar/internal": {
+      "file_count": 2,
+      "non_synthetic_files": 2,
+      "total_lines": 344,
+      "total_bytes": 13328,
+      "files": [
+        {
+          "file": "controls/SeekBar/internal/Marker.java",
+          "lines": 160,
+          "bytes": 6502,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "Marker"
+          ],
+          "method_count_approx": 14
+        },
+        {
+          "file": "controls/SeekBar/internal/PopupIndicator.java",
+          "lines": 184,
+          "bytes": 6826,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "PopupIndicator",
+            "Floater"
+          ],
+          "method_count_approx": 21
+        }
+      ]
+    },
+    "controls/SeekBar/internal/compat": {
+      "file_count": 4,
+      "non_synthetic_files": 4,
+      "total_lines": 176,
+      "total_bytes": 5703,
+      "files": [
+        {
+          "file": "controls/SeekBar/internal/compat/AnimatorCompat.java",
+          "lines": 48,
+          "bytes": 1281,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "AnimatorCompat",
+            "AnimationFrameUpdateListener",
+            "AnimatorCompatBase"
+          ],
+          "method_count_approx": 9
+        },
+        {
+          "file": "controls/SeekBar/internal/compat/AnimatorCompatV11.java",
+          "lines": 35,
+          "bytes": 1144,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "AnimatorCompatV11"
+          ],
+          "method_count_approx": 5
+        },
+        {
+          "file": "controls/SeekBar/internal/compat/SeekBarCompat.java",
+          "lines": 41,
+          "bytes": 1526,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "SeekBarCompat"
+          ],
+          "method_count_approx": 7
+        },
+        {
+          "file": "controls/SeekBar/internal/compat/SeekBarCompatDontCrash.java",
+          "lines": 52,
+          "bytes": 1752,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "SeekBarCompatDontCrash"
+          ],
+          "method_count_approx": 7
+        }
+      ]
+    },
+    "controls/SeekBar/internal/drawable": {
+      "file_count": 6,
+      "non_synthetic_files": 6,
+      "total_lines": 557,
+      "total_bytes": 19384,
+      "files": [
+        {
+          "file": "controls/SeekBar/internal/drawable/AlmostRippleDrawable.java",
+          "lines": 182,
+          "bytes": 6895,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "AlmostRippleDrawable"
+          ],
+          "method_count_approx": 10
+        },
+        {
+          "file": "controls/SeekBar/internal/drawable/MarkerDrawable.java",
+          "lines": 193,
+          "bytes": 7308,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "MarkerDrawable",
+            "MarkerAnimationListener"
+          ],
+          "method_count_approx": 16
+        },
+        {
+          "file": "controls/SeekBar/internal/drawable/StateDrawable.java",
+          "lines": 76,
+          "bytes": 2193,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "StateDrawable"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "controls/SeekBar/internal/drawable/ThumbDrawable.java",
+          "lines": 68,
+          "bytes": 1864,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ThumbDrawable"
+          ],
+          "method_count_approx": 9
+        },
+        {
+          "file": "controls/SeekBar/internal/drawable/TrackOvalDrawable.java",
+          "lines": 21,
+          "bytes": 617,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TrackOvalDrawable"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/SeekBar/internal/drawable/TrackRectDrawable.java",
+          "lines": 17,
+          "bytes": 507,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TrackRectDrawable"
+          ],
+          "method_count_approx": 1
+        }
+      ]
+    },
+    "controls/filePicker": {
+      "file_count": 5,
+      "non_synthetic_files": 5,
+      "total_lines": 334,
+      "total_bytes": 12204,
+      "files": [
+        {
+          "file": "controls/filePicker/ExternalStorageNotAvailableException.java",
+          "lines": 8,
+          "bytes": 263,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ExternalStorageNotAvailableException"
+          ],
+          "method_count_approx": 0
+        },
+        {
+          "file": "controls/filePicker/FileChooserDialog.java",
+          "lines": 195,
+          "bytes": 7591,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "FileChooserDialog",
+            "ChooserListener",
+            "ChooserType"
+          ],
+          "method_count_approx": 10
+        },
+        {
+          "file": "controls/filePicker/Item.java",
+          "lines": 31,
+          "bytes": 707,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "Item"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "controls/filePicker/ItemHolder.java",
+          "lines": 60,
+          "bytes": 2182,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ItemHolder",
+            "OnItemClickListener"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "controls/filePicker/ItemsAdapter.java",
+          "lines": 40,
+          "bytes": 1461,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ItemsAdapter"
+          ],
+          "method_count_approx": 4
+        }
+      ]
+    },
+    "controls/functions": {
+      "file_count": 5,
+      "non_synthetic_files": 5,
+      "total_lines": 321,
+      "total_bytes": 8518,
+      "files": [
+        {
+          "file": "controls/functions/Line2D.java",
+          "lines": 39,
+          "bytes": 716,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "Line2D"
+          ],
+          "method_count_approx": 5
+        },
+        {
+          "file": "controls/functions/baseInterval.java",
+          "lines": 63,
+          "bytes": 1645,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "baseInterval"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "controls/functions/interval.java",
+          "lines": 68,
+          "bytes": 1547,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "interval"
+          ],
+          "method_count_approx": 10
+        },
+        {
+          "file": "controls/functions/spansIntervals.java",
+          "lines": 101,
+          "bytes": 3033,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "spansIntervals"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "controls/functions/uniformScale.java",
+          "lines": 50,
+          "bytes": 1577,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "uniformScale"
+          ],
+          "method_count_approx": 11
+        }
+      ]
+    },
+    "controls/widgets": {
+      "file_count": 45,
+      "non_synthetic_files": 42,
+      "total_lines": 6495,
+      "total_bytes": 266373,
+      "files": [
+        {
+          "file": "controls/widgets/AdaptableScrollView.java",
+          "lines": 36,
+          "bytes": 1440,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "AdaptableScrollView"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/BezierTools.java",
+          "lines": 519,
+          "bytes": 24235,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BezierTools",
+            "OnBezierToolsAction"
+          ],
+          "method_count_approx": 33
+        },
+        {
+          "file": "controls/widgets/CheckeredBgProvider.java",
+          "lines": 87,
+          "bytes": 2619,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CheckeredBgProvider"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "controls/widgets/CustomTextMenu$$ExternalSyntheticLambda0.java",
+          "lines": 18,
+          "bytes": 530,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "CustomTextMenu"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/CustomTextMenu.java",
+          "lines": 158,
+          "bytes": 6123,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CustomTextMenu"
+          ],
+          "method_count_approx": 9
+        },
+        {
+          "file": "controls/widgets/EraseBitmapDialog.java",
+          "lines": 295,
+          "bytes": 14040,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "EraseBitmapDialog",
+            "EraseBitmapInterface"
+          ],
+          "method_count_approx": 21
+        },
+        {
+          "file": "controls/widgets/ImageErasePreviewer.java",
+          "lines": 121,
+          "bytes": 5100,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImageErasePreviewer"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "controls/widgets/ImageEraseView.java",
+          "lines": 637,
+          "bytes": 29574,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImageEraseView",
+            "EraserMode",
+            "OnMaskChange",
+            "OnNeedUpdatePreview",
+            "SelectionShape",
+            "TouchMode"
+          ],
+          "method_count_approx": 26
+        },
+        {
+          "file": "controls/widgets/ImageShowPick$$ExternalSyntheticLambda0.java",
+          "lines": 19,
+          "bytes": 685,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "ImageShowPick"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/ImageShowPick.java",
+          "lines": 144,
+          "bytes": 5536,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImageShowPick",
+            "OnColorChange"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "controls/widgets/ImportedImageList$$ExternalSyntheticLambda0.java",
+          "lines": 15,
+          "bytes": 491,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "ImportedImageList"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/ImportedImageList.java",
+          "lines": 378,
+          "bytes": 14110,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ImportedImageList",
+            "OnImageListAction",
+            "ResImage"
+          ],
+          "method_count_approx": 21
+        },
+        {
+          "file": "controls/widgets/PickFromBgDialog.java",
+          "lines": 87,
+          "bytes": 3824,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "PickFromBgDialog",
+            "OnColorPickedBg"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "controls/widgets/RadiusIndicator.java",
+          "lines": 56,
+          "bytes": 1736,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "RadiusIndicator"
+          ],
+          "method_count_approx": 5
+        },
+        {
+          "file": "controls/widgets/SeekArc.java",
+          "lines": 401,
+          "bytes": 14899,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "SeekArc",
+            "OnSeekArcChangeListener"
+          ],
+          "method_count_approx": 33
+        },
+        {
+          "file": "controls/widgets/ShapeChoiceId.java",
+          "lines": 120,
+          "bytes": 4862,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ShapeChoiceId",
+            "shapeChangeEvent"
+          ],
+          "method_count_approx": 8
+        },
+        {
+          "file": "controls/widgets/ShapePreviewButton.java",
+          "lines": 59,
+          "bytes": 2020,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ShapePreviewButton"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "controls/widgets/ZoomButton.java",
+          "lines": 184,
+          "bytes": 6785,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ZoomButton",
+            "OnZoomEvent",
+            "ZoomLabel"
+          ],
+          "method_count_approx": 16
+        },
+        {
+          "file": "controls/widgets/aspectButton.java",
+          "lines": 83,
+          "bytes": 3232,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "aspectButton"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "controls/widgets/aspect_ratio_preview.java",
+          "lines": 63,
+          "bytes": 2083,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "aspect_ratio_preview"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "controls/widgets/colorButton.java",
+          "lines": 175,
+          "bytes": 6802,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "colorButton",
+            "colorChangeNotify"
+          ],
+          "method_count_approx": 13
+        },
+        {
+          "file": "controls/widgets/colorHandle.java",
+          "lines": 204,
+          "bytes": 7621,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "colorHandle",
+            "OnHandleTouchListener"
+          ],
+          "method_count_approx": 15
+        },
+        {
+          "file": "controls/widgets/cropView.java",
+          "lines": 219,
+          "bytes": 10267,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "cropView",
+            "draggingSides",
+            "name",
+            "AnonymousClass1"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "controls/widgets/floatingPanelsHolder.java",
+          "lines": 52,
+          "bytes": 1692,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "floatingPanelsHolder"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "controls/widgets/gradientTool_Preview.java",
+          "lines": 272,
+          "bytes": 11987,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "gradientTool_Preview",
+            "lineEquation",
+            "defaultDirections"
+          ],
+          "method_count_approx": 13
+        },
+        {
+          "file": "controls/widgets/gradientTool_controls.java",
+          "lines": 100,
+          "bytes": 4312,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "gradientTool_controls"
+          ],
+          "method_count_approx": 12
+        },
+        {
+          "file": "controls/widgets/gradientTool_slider.java",
+          "lines": 407,
+          "bytes": 16464,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "gradientTool_slider",
+            "backgroundDrawableHolder"
+          ],
+          "method_count_approx": 26
+        },
+        {
+          "file": "controls/widgets/noScrollPager.java",
+          "lines": 21,
+          "bytes": 557,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "noScrollPager"
+          ],
+          "method_count_approx": 2
+        },
+        {
+          "file": "controls/widgets/option_label.java",
+          "lines": 58,
+          "bytes": 1959,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "option_label"
+          ],
+          "method_count_approx": 2
+        },
+        {
+          "file": "controls/widgets/option_toggle.java",
+          "lines": 39,
+          "bytes": 1315,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "option_toggle"
+          ],
+          "method_count_approx": 4
+        },
+        {
+          "file": "controls/widgets/option_ui.java",
+          "lines": 67,
+          "bytes": 2518,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "option_ui"
+          ],
+          "method_count_approx": 4
+        },
+        {
+          "file": "controls/widgets/preset_ui.java",
+          "lines": 120,
+          "bytes": 4552,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "preset_ui"
+          ],
+          "method_count_approx": 13
+        },
+        {
+          "file": "controls/widgets/presets_holder.java",
+          "lines": 48,
+          "bytes": 1577,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "presets_holder"
+          ],
+          "method_count_approx": 5
+        },
+        {
+          "file": "controls/widgets/quoteCard.java",
+          "lines": 26,
+          "bytes": 861,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "quoteCard"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/removeColorTools.java",
+          "lines": 133,
+          "bytes": 4965,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "removeColorTools",
+            "OnRemoveColorToolsAction"
+          ],
+          "method_count_approx": 14
+        },
+        {
+          "file": "controls/widgets/scrollViewColored.java",
+          "lines": 16,
+          "bytes": 423,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "scrollViewColored"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/scrollableLinearLayout.java",
+          "lines": 33,
+          "bytes": 970,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "scrollableLinearLayout"
+          ],
+          "method_count_approx": 2
+        },
+        {
+          "file": "controls/widgets/section_title.java",
+          "lines": 35,
+          "bytes": 1134,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "section_title"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/seekArc_ui.java",
+          "lines": 27,
+          "bytes": 939,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "seekArc_ui"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/slider_ui.java",
+          "lines": 107,
+          "bytes": 3285,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "slider_ui"
+          ],
+          "method_count_approx": 15
+        },
+        {
+          "file": "controls/widgets/strokeTextView.java",
+          "lines": 18,
+          "bytes": 488,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "strokeTextView"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "controls/widgets/textSelector.java",
+          "lines": 439,
+          "bytes": 18943,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "textSelector",
+            "circle"
+          ],
+          "method_count_approx": 40
+        },
+        {
+          "file": "controls/widgets/textureSelector.java",
+          "lines": 110,
+          "bytes": 5126,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "textureSelector",
+            "textureSelectorInterface"
+          ],
+          "method_count_approx": 9
+        },
+        {
+          "file": "controls/widgets/unifiedColor_selector.java",
+          "lines": 273,
+          "bytes": 13273,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "unifiedColor_selector",
+            "onColorChangeListener"
+          ],
+          "method_count_approx": 20
+        },
+        {
+          "file": "controls/widgets/verticalScrollViewColored.java",
+          "lines": 16,
+          "bytes": 419,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "verticalScrollViewColored"
+          ],
+          "method_count_approx": 1
+        }
+      ]
+    },
+    "core": {
+      "file_count": 40,
+      "non_synthetic_files": 28,
+      "total_lines": 15202,
+      "total_bytes": 775819,
+      "files": [
+        {
+          "file": "AbstractComponent.java",
+          "lines": 48,
+          "bytes": 1218,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "AbstractComponent",
+            "OnHandleResize",
+            "OnHandleRotate"
+          ],
+          "method_count_approx": 5
+        },
+        {
+          "file": "BuildConfig.java",
+          "lines": 10,
+          "bytes": 382,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BuildConfig"
+          ],
+          "method_count_approx": 0
+        },
+        {
+          "file": "BundleJSONConverter.java",
+          "lines": 161,
+          "bytes": 6461,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "BundleJSONConverter",
+            "Setter"
+          ],
+          "method_count_approx": 16
+        },
+        {
+          "file": "ColorPicker.java",
+          "lines": 215,
+          "bytes": 7737,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ColorPicker",
+            "ColorChangedListener"
+          ],
+          "method_count_approx": 21
+        },
+        {
+          "file": "ColorPickerSlider.java",
+          "lines": 181,
+          "bytes": 6974,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ColorPickerSlider",
+            "colorSliderEvent"
+          ],
+          "method_count_approx": 13
+        },
+        {
+          "file": "ContactDialog.java",
+          "lines": 114,
+          "bytes": 4592,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ContactDialog"
+          ],
+          "method_count_approx": 8
+        },
+        {
+          "file": "CustomMotionEvent.java",
+          "lines": 66,
+          "bytes": 1803,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CustomMotionEvent"
+          ],
+          "method_count_approx": 7
+        },
+        {
+          "file": "GradientMaker.java",
+          "lines": 374,
+          "bytes": 15466,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "GradientMaker",
+            "OnGradientSelectedListener",
+            "GradientFill"
+          ],
+          "method_count_approx": 31
+        },
+        {
+          "file": "GridPanel.java",
+          "lines": 549,
+          "bytes": 19492,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "GridPanel",
+            "OnGridUpdated",
+            "Marker",
+            "MarkerList"
+          ],
+          "method_count_approx": 40
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda0.java",
+          "lines": 15,
+          "bytes": 442,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda1.java",
+          "lines": 13,
+          "bytes": 519,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda2.java",
+          "lines": 17,
+          "bytes": 561,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda3.java",
+          "lines": 13,
+          "bytes": 554,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda4.java",
+          "lines": 15,
+          "bytes": 443,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda5.java",
+          "lines": 15,
+          "bytes": 453,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda6.java",
+          "lines": 13,
+          "bytes": 552,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda7.java",
+          "lines": 15,
+          "bytes": 442,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda8.java",
+          "lines": 18,
+          "bytes": 608,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity$$ExternalSyntheticLambda9.java",
+          "lines": 15,
+          "bytes": 491,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "MainActivity"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "MainActivity.java",
+          "lines": 3636,
+          "bytes": 174690,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "MainActivity",
+            "ResOp",
+            "MyLicenseCheckerCallback"
+          ],
+          "method_count_approx": 267
+        },
+        {
+          "file": "PinnedSectionListView.java",
+          "lines": 383,
+          "bytes": 15527,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "PinnedSectionListView",
+            "PinnedSectionListAdapter",
+            "PinnedSection"
+          ],
+          "method_count_approx": 24
+        },
+        {
+          "file": "R.java",
+          "lines": 4268,
+          "bytes": 295825,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "R",
+            "anim",
+            "animator",
+            "array",
+            "attr",
+            "bool",
+            "color",
+            "dimen",
+            "drawable",
+            "font",
+            "id",
+            "integer",
+            "interpolator",
+            "layout",
+            "menu",
+            "plurals",
+            "raw",
+            "string",
+            "style",
+            "styleable",
+            "xml"
+          ],
+          "method_count_approx": 0
+        },
+        {
+          "file": "TinyDB.java",
+          "lines": 326,
+          "bytes": 10858,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "TinyDB"
+          ],
+          "method_count_approx": 33
+        },
+        {
+          "file": "ZoomWidget.java",
+          "lines": 342,
+          "bytes": 12847,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ZoomWidget",
+            "Mode",
+            "OnZoomListener"
+          ],
+          "method_count_approx": 31
+        },
+        {
+          "file": "appActionConstants.java",
+          "lines": 95,
+          "bytes": 5055,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "appActionConstants"
+          ],
+          "method_count_approx": 0
+        },
+        {
+          "file": "appDefault.java",
+          "lines": 41,
+          "bytes": 3694,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "appDefault"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "appStateConstants.java",
+          "lines": 300,
+          "bytes": 21644,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "appStateConstants"
+          ],
+          "method_count_approx": 0
+        },
+        {
+          "file": "colorPickerAdvanced.java",
+          "lines": 222,
+          "bytes": 9415,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "colorPickerAdvanced",
+            "ColorPickedListener"
+          ],
+          "method_count_approx": 20
+        },
+        {
+          "file": "colorPickerDialog.java",
+          "lines": 135,
+          "bytes": 6998,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "colorPickerDialog",
+            "OnColorSelectedListener"
+          ],
+          "method_count_approx": 12
+        },
+        {
+          "file": "commonFuncs.java",
+          "lines": 1016,
+          "bytes": 38998,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "commonFuncs"
+          ],
+          "method_count_approx": 106
+        },
+        {
+          "file": "export_image_dialog.java",
+          "lines": 151,
+          "bytes": 6375,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "export_image_dialog"
+          ],
+          "method_count_approx": 10
+        },
+        {
+          "file": "imageSizeDialog.java",
+          "lines": 207,
+          "bytes": 7600,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "imageSizeDialog",
+            "imageSizeListener"
+          ],
+          "method_count_approx": 17
+        },
+        {
+          "file": "projectsBrowser$5$$ExternalSyntheticLambda0.java",
+          "lines": 20,
+          "bytes": 640,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "projectsBrowser"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "projectsBrowser.java",
+          "lines": 321,
+          "bytes": 15895,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "projectsBrowser",
+            "ProjectAdapterListener",
+            "projectPickEvent",
+            "ProjectsCompare",
+            "ProjectItem",
+            "ProjectListAdapter"
+          ],
+          "method_count_approx": 23
+        },
+        {
+          "file": "quotes_browser$$ExternalSyntheticLambda0.java",
+          "lines": 13,
+          "bytes": 523,
+          "is_synthetic_lambda": true,
+          "declared_types": [
+            "quotes_browser"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "quotes_browser.java",
+          "lines": 257,
+          "bytes": 12544,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "quotes_browser"
+          ],
+          "method_count_approx": 19
+        },
+        {
+          "file": "shapesPickerDialog.java",
+          "lines": 87,
+          "bytes": 3591,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "shapesPickerDialog",
+            "shapePickEvent"
+          ],
+          "method_count_approx": 7
+        },
+        {
+          "file": "stylesBrowser.java",
+          "lines": 210,
+          "bytes": 9513,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "stylesBrowser",
+            "stylePickEvent"
+          ],
+          "method_count_approx": 11
+        },
+        {
+          "file": "textContainer.java",
+          "lines": 1211,
+          "bytes": 50284,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "textContainer",
+            "OnLayersListener",
+            "OnSelectionChangedListener",
+            "floatObject",
+            "name",
+            "AnonymousClass1"
+          ],
+          "method_count_approx": 68
+        },
+        {
+          "file": "textEditorDialog.java",
+          "lines": 94,
+          "bytes": 4113,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "textEditorDialog",
+            "onTextChangedListener"
+          ],
+          "method_count_approx": 7
+        }
+      ]
+    },
+    "effects": {
+      "file_count": 4,
+      "non_synthetic_files": 4,
+      "total_lines": 332,
+      "total_bytes": 12651,
+      "files": [
+        {
+          "file": "effects/ColorFilterGenerator.java",
+          "lines": 91,
+          "bytes": 4777,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "ColorFilterGenerator"
+          ],
+          "method_count_approx": 6
+        },
+        {
+          "file": "effects/noise_bg.java",
+          "lines": 84,
+          "bytes": 2659,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "noise_bg"
+          ],
+          "method_count_approx": 7
+        },
+        {
+          "file": "effects/stripes_bg.java",
+          "lines": 81,
+          "bytes": 2457,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "stripes_bg"
+          ],
+          "method_count_approx": 7
+        },
+        {
+          "file": "effects/vignette_fg.java",
+          "lines": 76,
+          "bytes": 2758,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "vignette_fg"
+          ],
+          "method_count_approx": 6
+        }
+      ]
+    },
+    "font": {
+      "file_count": 7,
+      "non_synthetic_files": 7,
+      "total_lines": 913,
+      "total_bytes": 38116,
+      "files": [
+        {
+          "file": "font/CustomTypefaceSpan.java",
+          "lines": 47,
+          "bytes": 1258,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "CustomTypefaceSpan"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "font/FontDialogPagerAdapter.java",
+          "lines": 41,
+          "bytes": 1226,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "FontDialogPagerAdapter"
+          ],
+          "method_count_approx": 3
+        },
+        {
+          "file": "font/customTypeface.java",
+          "lines": 23,
+          "bytes": 469,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "customTypeface"
+          ],
+          "method_count_approx": 2
+        },
+        {
+          "file": "font/fontDialogFragment.java",
+          "lines": 101,
+          "bytes": 3945,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "fontDialogFragment",
+            "fontDialogInterface"
+          ],
+          "method_count_approx": 12
+        },
+        {
+          "file": "font/fontFragment.java",
+          "lines": 306,
+          "bytes": 13184,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "fontFragment"
+          ],
+          "method_count_approx": 24
+        },
+        {
+          "file": "font/fontItem.java",
+          "lines": 26,
+          "bytes": 710,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "fontItem"
+          ],
+          "method_count_approx": 1
+        },
+        {
+          "file": "font/fontListAdapter.java",
+          "lines": 369,
+          "bytes": 17324,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "fontListAdapter",
+            "AdapterCallback",
+            "OnContentChangeListener"
+          ],
+          "method_count_approx": 14
+        }
+      ]
+    },
+    "layers": {
+      "file_count": 2,
+      "non_synthetic_files": 2,
+      "total_lines": 892,
+      "total_bytes": 38654,
+      "files": [
+        {
+          "file": "layers/LayerObject.java",
+          "lines": 685,
+          "bytes": 30287,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "LayerObject",
+            "OnLayerAction",
+            "TouchMode",
+            "name",
+            "AnonymousClass1"
+          ],
+          "method_count_approx": 32
+        },
+        {
+          "file": "layers/LayersHolder.java",
+          "lines": 207,
+          "bytes": 8367,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "LayersHolder",
+            "OnButtonsListener"
+          ],
+          "method_count_approx": 16
+        }
+      ]
+    },
+    "undo": {
+      "file_count": 3,
+      "non_synthetic_files": 3,
+      "total_lines": 378,
+      "total_bytes": 15507,
+      "files": [
+        {
+          "file": "undo/History.java",
+          "lines": 195,
+          "bytes": 6308,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "History",
+            "ComponentType",
+            "OnHistoryListener"
+          ],
+          "method_count_approx": 19
+        },
+        {
+          "file": "undo/HistoryType.java",
+          "lines": 12,
+          "bytes": 199,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "HistoryType"
+          ],
+          "method_count_approx": 0
+        },
+        {
+          "file": "undo/UndoOperation.java",
+          "lines": 171,
+          "bytes": 9000,
+          "is_synthetic_lambda": false,
+          "declared_types": [
+            "UndoOperation",
+            "name",
+            "AnonymousClass1"
+          ],
+          "method_count_approx": 4
+        }
+      ]
+    }
+  }
+}

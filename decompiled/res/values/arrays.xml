@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="al_exo_playback_speeds">
+        <item>0.25x</item>
+        <item>0.5x</item>
+        <item>0.75x</item>
+        <item>@string/al_exo_controls_playback_speed_normal</item>
+        <item>1.25x</item>
+        <item>1.5x</item>
+        <item>2x</item>
+    </string-array>
+    <integer-array name="al_exo_speed_multiplied_by_100">
+        <item>25</item>
+        <item>50</item>
+        <item>75</item>
+        <item>100</item>
+        <item>125</item>
+        <item>150</item>
+        <item>200</item>
+    </integer-array>
+    <string-array name="aspect_preset">
+        <item>Custom</item>
+        <item>Square</item>
+        <item>Profile Picture (square)</item>
+        <item>Youtube channel banner</item>
+        <item>Youtube thumbnail</item>
+        <item>Facebook cover art</item>
+        <item>Google Plus cover photo</item>
+        <item>Twitter header size</item>
+    </string-array>
+    <string-array name="gradient_types">
+        <item>linear horizontal</item>
+        <item>linear vertical</item>
+        <item>radial</item>
+    </string-array>
+    <string-array name="image_format">
+        <item>jpg (no transparency)</item>
+        <item>png</item>
+    </string-array>
+    <string-array name="quality_presets">
+        <item>default</item>
+        <item>custom</item>
+        <item>low</item>
+        <item>medium</item>
+        <item>high</item>
+        <item>very high</item>
+        <item>ultra</item>
+    </string-array>
+</resources>

@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:background="#45000000" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:background="@drawable/projects_browser_bg" android:layout_width="340.0dp" android:layout_height="match_parent" android:layout_margin="32.0dp" android:animateLayoutChanges="true">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="40.0dp">
+            <Button android:textColor="#6d6d6d" android:id="@id/styles_load_default" android:background="@drawable/custom_tab_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="1.0dp" android:layout_marginTop="1.0dp" android:text="@string/default_styles" android:layout_weight="1.0" />
+            <Button android:textColor="#6d6d6d" android:id="@id/styles_load_custom" android:background="@drawable/custom_tab_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="1.0dp" android:layout_marginRight="1.0dp" android:text="@string/my_styles" android:layout_weight="1.0" />
+        </LinearLayout>
+        <TextView android:textSize="20.0sp" android:textColor="#999999" android:gravity="center" android:layout_gravity="center" android:id="@id/text_styles_warning" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="match_parent" android:text="No text styles found !" android:layout_weight="1.0" />
+        <ScrollView android:id="@id/default_styles_holder" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:layout_weight="1.0">
+            <androidx.gridlayout.widget.GridLayout android:layout_gravity="center_horizontal" android:id="@id/insertDefaultStyles" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:animateLayoutChanges="true" app:columnCount="3" />
+        </ScrollView>
+        <ScrollView android:id="@id/custom_styles_holder" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="8.0dp" android:layout_weight="1.0">
+            <androidx.gridlayout.widget.GridLayout android:layout_gravity="center_horizontal" android:id="@id/insertCustomStyles" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" android:animateLayoutChanges="true" app:columnCount="3" />
+        </ScrollView>
+        <Button android:textColor="#019688" android:layout_gravity="right|bottom" android:id="@id/styles_ok" android:background="@drawable/dark_flat_button_style" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginRight="1.0dp" android:layout_marginBottom="3.0dp" android:src="@drawable/ic_done" android:scaleType="centerInside" android:text="@string/ok_caps" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout android:background="#fbfbfb" android:layout_width="wrap_content" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:gravity="center" android:orientation="vertical" android:id="@id/gradient_types_holder" android:background="@drawable/gradients_holder" android:layout_width="40.0dp" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.gradientTool_Preview android:layout_gravity="center" android:id="@id/gradientPreview" android:background="@drawable/checkered_bg" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_weight="1.0" />
+            <FrameLayout android:id="@id/gradient_slider_holder" android:paddingLeft="3.0dp" android:paddingTop="3.0dp" android:paddingRight="3.0dp" android:layout_width="match_parent" android:layout_height="wrap_content">
+                <com.imaginstudio.imagetools.pixellab.controls.widgets.gradientTool_slider android:layout_gravity="center" android:id="@id/gradientSlider" android:layout_width="match_parent" android:layout_height="40.0dp" android:layout_margin="8.0dp" />
+            </FrameLayout>
+        </LinearLayout>
+        <com.imaginstudio.imagetools.pixellab.controls.widgets.gradientTool_controls android:layout_gravity="center" android:id="@id/gradientControls" android:background="@drawable/gradients_holder" android:paddingLeft="3.0dp" android:paddingRight="3.0dp" android:layout_width="wrap_content" android:layout_height="match_parent" />
+    </LinearLayout>
+</RelativeLayout>

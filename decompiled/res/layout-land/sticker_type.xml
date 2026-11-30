@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="wrap_content" android:weightSum="1.0"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:orientation="vertical" android:id="@id/segment_holder" android:background="@drawable/segmented_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="2.0dp" android:layout_marginBottom="2.0dp">
+        <info.hoang8f.android.segmented.SegmentedGroup android:orientation="vertical" android:id="@id/segmented_types" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="6.0dp" android:baselineAligned="false" android:layout_weight="1.0">
+            <RadioButton android:textSize="12.0sp" android:id="@id/sticker_rButton" android:layout_width="wrap_content" android:layout_height="25.0dp" android:checked="true" android:text="@string/controls_stickers" style="@style/RadioButton" />
+            <RadioButton android:textSize="12.0sp" android:id="@id/premium_rButton" android:visibility="gone" android:layout_width="wrap_content" android:layout_height="wrap_content" android:text="@string/stickers" style="@style/RadioButton" />
+            <RadioButton android:textSize="12.0sp" android:id="@id/emoji_rButton" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="25.0dp" android:checked="false" android:text="emojis" style="@style/RadioButton" />
+        </info.hoang8f.android.segmented.SegmentedGroup>
+    </LinearLayout>
+</LinearLayout>

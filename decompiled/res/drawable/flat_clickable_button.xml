@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:exitFadeDuration="200"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <layer-list>
+            <item>
+                <shape>
+                    <solid android:color="#3c000000" />
+                    <corners android:radius="30.0dp" />
+                </shape>
+            </item>
+            <item android:bottom="2.0dp">
+                <shape>
+                    <solid android:color="#008cec" />
+                    <corners android:radius="30.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+    <item>
+        <layer-list>
+            <item>
+                <shape>
+                    <solid android:color="#3c000000" />
+                    <corners android:radius="30.0dp" />
+                </shape>
+            </item>
+            <item android:bottom="2.0dp">
+                <shape>
+                    <solid android:color="#0099ff" />
+                    <corners android:radius="30.0dp" />
+                </shape>
+            </item>
+        </layer-list>
+    </item>
+</selector>

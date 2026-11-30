@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector android:exitFadeDuration="200"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:state_pressed="true">
+        <shape>
+            <solid android:color="#008cec" />
+        </shape>
+    </item>
+    <item>
+        <shape>
+            <solid android:color="#0099ff" />
+        </shape>
+    </item>
+</selector>

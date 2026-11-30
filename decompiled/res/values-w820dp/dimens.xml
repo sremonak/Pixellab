@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="activity_horizontal_margin">64.0dp</dimen>
+    <dimen name="horizontal_option_ui_icon">70.0dp</dimen>
+    <dimen name="horizontal_option_ui_text">10.0sp</dimen>
+    <dimen name="horizontal_panel_dim">230.0dp</dimen>
+</resources>

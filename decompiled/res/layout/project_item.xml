@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="horizontal" android:background="@drawable/project_item" android:layout_width="match_parent" android:layout_height="55.0dp" android:layout_marginLeft="10.0dp" android:layout_marginTop="5.0dp" android:layout_marginRight="10.0dp" android:layout_marginBottom="5.0dp">
+        <FrameLayout android:layout_width="55.0dp" android:layout_height="55.0dp" android:foreground="@drawable/preset_bg_hl" android:foregroundGravity="fill">
+            <ImageView android:layout_gravity="center" android:id="@id/project_thumb" android:background="@drawable/preset_bg_bm" android:layout_width="match_parent" android:layout_height="match_parent" android:scaleType="fitCenter" android:cropToPadding="false" />
+            <View android:id="@id/preset_highlight_holder" android:background="@drawable/preset_bg_inshadow" android:layout_width="match_parent" android:layout_height="match_parent" />
+        </FrameLayout>
+        <TextView android:textSize="12.0sp" android:textColor="#757575" android:ellipsize="end" android:gravity="center_vertical" android:layout_gravity="center" android:id="@id/project_item_text" android:padding="5.0dp" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginLeft="10.0dp" android:maxWidth="70.0dp" android:text="Project's name. Actually you shouldn't see this." android:maxLines="2" android:layout_weight="1.0" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="wrap_content" android:layout_height="match_parent">
+            <ImageButton android:id="@id/project_share" android:background="@drawable/transparent_round_button_style" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginLeft="4.0dp" android:scaleType="centerInside" app:srcCompat="@drawable/project_share" />
+            <ImageButton android:id="@id/project_delete" android:background="@drawable/transparent_round_button_style" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_marginRight="4.0dp" android:scaleType="centerInside" app:srcCompat="@drawable/project_delete" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

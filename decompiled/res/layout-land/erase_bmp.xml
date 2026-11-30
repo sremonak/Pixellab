@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="horizontal" android:background="#212121" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="vertical" android:background="#3575e0" android:layout_width="78.0dp" android:layout_height="match_parent">
+        <ImageButton android:id="@id/erase_erase" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/eraser_erase" />
+        <ImageButton android:id="@id/erase_sel" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_select_free" />
+        <ImageButton android:id="@id/erase_bmp_undo" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/action_undo" />
+        <view android:layout_gravity="center" android:id="@id/erase_zoomButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dp" class="com.imaginstudio.imagetools.pixellab.controls.widgets.ZoomButton" />
+        <ImageButton android:id="@id/erase_bmp_ok" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_done" />
+    </LinearLayout>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.imaginstudio.imagetools.pixellab.controls.widgets.ImageErasePreviewer android:id="@id/erase_content" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="50.0dp">
+            <FrameLayout android:id="@id/erase_bmp_content" android:layout_width="match_parent" android:layout_height="match_parent">
+                <view android:id="@id/erase_bmp_checkered" android:layout_width="match_parent" android:layout_height="match_parent" class="com.imaginstudio.imagetools.pixellab.controls.widgets.CheckeredBgProvider" />
+            </FrameLayout>
+            <view android:id="@id/erase_zoomWidget" android:layout_width="wrap_content" android:layout_height="wrap_content" class="com.imaginstudio.imagetools.pixellab.ZoomWidget" />
+        </com.imaginstudio.imagetools.pixellab.controls.widgets.ImageErasePreviewer>
+        <LinearLayout android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="50.0dp">
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/erase_sel_panel" android:background="#263238" android:visibility="gone" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent" android:animateLayoutChanges="true">
+                <ImageButton android:id="@id/sel_type_free" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_select_free" />
+                <ImageButton android:id="@id/sel_type_square" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_select_square" />
+                <ImageButton android:id="@id/sel_type_circle" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_select_circle" />
+                <ImageButton android:id="@id/sel_remove_selection" android:background="@drawable/top_bar_button" android:visibility="gone" android:layout_width="38.0dp" android:layout_height="38.0dp" app:srcCompat="@drawable/selection" />
+                <ImageButton android:id="@id/sel_remove_invert" android:background="@drawable/top_bar_button" android:visibility="gone" android:layout_width="38.0dp" android:layout_height="38.0dp" app:srcCompat="@drawable/selection_invert" />
+                <ImageButton android:id="@id/sel_free_delL" android:background="@drawable/top_bar_button" android:visibility="gone" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="4.0dp" app:srcCompat="@drawable/erase_sel_undo" />
+            </LinearLayout>
+            <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/erase_panel1" android:background="#263238" android:clickable="true" android:layout_width="match_parent" android:layout_height="match_parent">
+                <com.imaginstudio.imagetools.pixellab.controls.widgets.RadiusIndicator android:id="@id/erase_radius_ind" android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginRight="4.0dp" />
+                <SeekBar android:id="@id/erase_radius" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:max="10" android:layout_weight="1.0" />
+                <SeekBar android:id="@id/erase_blur" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:max="15" android:layout_weight="1.0" />
+                <ImageView android:layout_width="50.0dp" android:layout_height="50.0dp" android:layout_marginLeft="4.0dp" android:layout_marginRight="4.0dp" android:scaleType="center" app:srcCompat="@drawable/add_size_under" />
+                <SeekBar android:id="@id/erase_size_under" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="2.0dp" android:max="100" android:layout_weight="1.0" />
+            </LinearLayout>
+        </LinearLayout>
+    </FrameLayout>
+</LinearLayout>

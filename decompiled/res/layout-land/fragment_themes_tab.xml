@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center" android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent">
+        <com.imaginstudio.imagetools.pixellab.controls.widgets.verticalScrollViewColored android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:layout_weight="1.0" android:requiresFadingEdge="vertical">
+            <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/presets_space" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+                <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/browse_projects" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="75" custom:optionIcon="@drawable/controls_projects" custom:optionIconOnly="true" custom:optionText="@string/controls_projects" />
+                <View android:id="@id/presets_separator" android:background="#14000000" android:layout_width="45.0dp" android:layout_height="1.0dp" android:layout_margin="4.0dp" />
+                <LinearLayout android:gravity="center_horizontal" android:orientation="vertical" android:id="@id/assetPresets" android:layout_width="match_parent" android:layout_height="match_parent" />
+            </LinearLayout>
+        </com.imaginstudio.imagetools.pixellab.controls.widgets.verticalScrollViewColored>
+    </LinearLayout>
+</FrameLayout>

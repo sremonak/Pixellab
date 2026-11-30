@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:gravity="center" android:orientation="horizontal" android:background="#3575e0" android:layout_width="match_parent" android:layout_height="wrap_content" android:animateLayoutChanges="true"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/top_Bar_main" android:layout_width="wrap_content" android:layout_height="38.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:layout_weight="1.0" android:layout_alignParentLeft="true" android:layout_alignParentBottom="true" android:animateLayoutChanges="false" android:layout_alignParentStart="true">
+        <RelativeLayout android:gravity="center_horizontal" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_marginLeft="4.0dp">
+            <include android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_centerHorizontal="true" android:layout_centerVertical="true" layout="@layout/quick_tools_panel" />
+        </RelativeLayout>
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_undo" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" android:alpha="0.5" app:srcCompat="@drawable/action_undo" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <view android:id="@id/zoom_button" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" class="com.imaginstudio.imagetools.pixellab.controls.widgets.ZoomButton" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_grid" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/grid24" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_layers" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/actions_layers" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+    </LinearLayout>
+    <LinearLayout android:gravity="center_horizontal" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/top_Bar_social" android:layout_width="wrap_content" android:layout_height="38.0dp" android:layout_marginTop="6.0dp" android:layout_marginBottom="6.0dp" android:layout_weight="1.0" android:layout_alignParentLeft="true" android:layout_alignParentTop="true" android:layout_alignParentStart="true">
+        <ImageButton android:layout_gravity="center" android:id="@id/action_add" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/ic_add" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_save" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/action_save" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_share" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/ic_share" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_quotes" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/ic_format_quote" />
+        <Space android:layout_width="0.0dp" android:layout_height="match_parent" android:layout_weight="1.0" />
+        <ImageButton android:layout_gravity="center" android:id="@id/action_menu" android:background="@drawable/top_bar_button" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_marginLeft="2.0dp" android:layout_marginRight="2.0dp" android:onClick="actionButtonClicked" app:srcCompat="@drawable/action_menu" />
+    </LinearLayout>
+</LinearLayout>

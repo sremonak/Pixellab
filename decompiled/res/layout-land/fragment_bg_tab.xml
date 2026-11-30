@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <ScrollView android:layout_gravity="center" android:layout_width="match_parent" android:layout_height="match_parent">
+        <androidx.gridlayout.widget.GridLayout android:layout_gravity="center_horizontal" android:id="@id/bg_controls" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:alignmentMode="alignBounds" custom:columnCount="2" custom:columnOrderPreserved="false" custom:useDefaultMargins="true">
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_color" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="33" custom:optionIcon="@drawable/controls_color" custom:optionText="@string/color_color" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_transparent" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="58" custom:optionIcon="@drawable/controls_bg_transparent" custom:optionText="@string/controls_transparent" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_image_size" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="65" custom:optionIcon="@drawable/resize_image" custom:optionText="@string/image_size" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_crop" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="66" custom:optionIcon="@drawable/controls_crop" custom:optionText="@string/bg_crop" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_image" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="43" custom:optionIcon="@drawable/controls_bg_image" custom:optionText="@string/controls_image" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_galley" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:layout_gravity="center_vertical" custom:optionAction="31" custom:optionIcon="@drawable/controls_gallery" custom:optionText="@string/controls_from_gallery" />
+            <com.imaginstudio.imagetools.pixellab.controls.widgets.option_ui android:id="@id/ui_bg_camera" android:layout_width="wrap_content" android:layout_height="wrap_content" custom:optionAction="32" custom:optionIcon="@drawable/controls_camera" custom:optionText="@string/controls_from_camera" />
+        </androidx.gridlayout.widget.GridLayout>
+    </ScrollView>
+</FrameLayout>

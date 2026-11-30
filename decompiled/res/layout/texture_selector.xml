@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/contentGoesHere" android:paddingLeft="4.0dp" android:paddingRight="4.0dp" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:layout_gravity="center_horizontal" android:orientation="horizontal" android:background="@drawable/blue_stroke" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginLeft="5.0dp" android:layout_marginTop="4.0dp" android:layout_marginRight="5.0dp">
+        <TextView android:gravity="center" android:layout_gravity="center" android:id="@id/textureName" android:layout_width="wrap_content" android:layout_height="match_parent" android:layout_margin="5.0dp" android:text="@string/texture_no_texture" android:singleLine="true" android:layout_weight="1.0" />
+        <ImageButton android:id="@id/textureSelect" android:background="@drawable/flat_blue_button" android:padding="2.0dp" android:layout_width="50.0dp" android:layout_height="40.0dp" android:src="@drawable/controls_gallery" android:scaleType="fitCenter" />
+        <View android:id="@id/textureDeleteSeparator" android:background="#356ddb" android:layout_width="1.0dp" android:layout_height="match_parent" />
+        <ImageButton android:id="@id/textureDelete" android:background="@drawable/flat_blue_button" android:padding="2.0dp" android:layout_width="50.0dp" android:layout_height="40.0dp" android:src="@drawable/controls_delete" android:scaleType="fitCenter" />
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@id/action_quick_edit_text" android:title="@string/action_edit_text" />
+    <item android:id="@id/action_quick_copy_text" android:title="@string/action_copy" />
+    <item android:id="@id/action_quick_scale_text" android:title="@string/action_scale" />
+    <item android:id="@id/action_quick_rotate_text" android:title="@string/action_rotate_object" />
+    <item android:id="@id/action_quick_front_text" android:title="@string/action_to_front" />
+    <item android:id="@id/action_quick_back_text" android:title="@string/action_to_back" />
+    <item android:id="@id/action_quick_rPos_text" android:title="@string/controls_relative_position" />
+    <item android:id="@id/action_quick_pos_text" android:title="@string/controls_position" />
+</menu>

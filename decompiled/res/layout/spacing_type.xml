@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android">
+    <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/segment_holder" android:background="@drawable/segmented_bg" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginTop="6.0dp" android:layout_marginBottom="2.0dp">
+        <info.hoang8f.android.segmented.SegmentedGroup android:layout_gravity="center_vertical" android:orientation="horizontal" android:id="@id/segmented_types_spacing" android:layout_width="wrap_content" android:layout_height="30.0dp" android:layout_margin="6.0dp" android:baselineAligned="false" android:layout_weight="1.0">
+            <RadioButton android:textSize="12.0sp" android:id="@id/letters_rButton" android:visibility="visible" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="true" android:text="@string/letters" style="@style/RadioButton" />
+            <RadioButton android:textSize="12.0sp" android:id="@id/words_rButton" android:layout_width="wrap_content" android:layout_height="wrap_content" android:checked="false" android:text="@string/words" style="@style/RadioButton" />
+        </info.hoang8f.android.segmented.SegmentedGroup>
+    </LinearLayout>
+</LinearLayout>

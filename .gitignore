@@ -1,0 +1,7 @@
+# Raw APK binaries downloaded from Google Drive (kept locally in workspace, excluded from Git)
+google_drive/*.apk
+
+# Python / OS artifacts
+__pycache__/
+*.py[cod]
+.DS_Store

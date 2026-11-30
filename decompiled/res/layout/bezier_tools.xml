@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:id="@id/content" android:layout_width="match_parent" android:layout_height="wrap_content"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:orientation="vertical" android:id="@id/bezierMainControls" android:layout_width="match_parent" android:layout_height="wrap_content">
+        <LinearLayout android:gravity="center" android:layout_gravity="center" android:orientation="horizontal" android:id="@id/bezier_navigationH" android:background="@drawable/quote_header_bg" android:padding="4.0dp" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="4.0dp">
+            <ImageButton android:id="@id/bezier_add" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/add_object" android:scaleType="centerInside" />
+            <ImageButton android:layout_gravity="center" android:id="@id/bezier_prev" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/previous_object" android:scaleType="centerInside" />
+            <FrameLayout android:id="@id/bezier_cHolder" android:layout_width="36.0dp" android:layout_height="36.0dp" />
+            <ImageButton android:id="@id/bezier_duplicate" android:background="@drawable/flat_blue_button_round" android:padding="7.0dp" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/copy24" android:scaleType="centerInside" />
+            <ImageButton android:id="@id/bezier_next" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/next_object" android:scaleType="centerInside" />
+            <ImageButton android:id="@id/bezier_remove" android:background="@drawable/flat_blue_button_round" android:layout_width="30.0dp" android:layout_height="30.0dp" android:layout_margin="3.0dp" android:src="@drawable/remove_object" android:scaleType="centerInside" />
+        </LinearLayout>
+        <FrameLayout android:id="@id/mode_labelH" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="3.0dp" />
+        <view android:layout_gravity="center_horizontal" android:id="@id/bezierModes" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_margin="3.0dp" class="com.imaginstudio.imagetools.pixellab.controls.SegmentedSelector" layout_width="match_parent" />
+        <FrameLayout android:id="@id/actions_labelH" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_margin="3.0dp" />
+        <LinearLayout android:gravity="center" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_margin="3.0dp">
+            <ImageButton android:id="@id/bezier_n_delete" android:background="@drawable/flat_blue_square_button" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" app:srcCompat="@drawable/del_node" />
+            <ImageButton android:id="@id/bezier_divide" android:background="@drawable/flat_blue_square_button" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" app:srcCompat="@drawable/divide_next" />
+            <ImageButton android:id="@id/bezier_close" android:background="@drawable/flat_blue_square_button" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" app:srcCompat="@drawable/close_path" />
+            <ImageButton android:id="@id/bezier_unclose" android:background="@drawable/flat_blue_square_button" android:visibility="gone" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" app:srcCompat="@drawable/open_path" />
+            <ImageButton android:id="@id/bezier_scale" android:background="@drawable/flat_blue_square_button" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" app:srcCompat="@drawable/scale_24" />
+            <ImageButton android:id="@id/bezier_rotate" android:background="@drawable/flat_blue_square_button" android:layout_width="34.0dp" android:layout_height="34.0dp" android:layout_margin="3.0dp" app:srcCompat="@drawable/rotate_24" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/bezier_fillH" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="4.0dp">
+            <view android:id="@id/view4" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:titleName="@string/fill_fill" class="com.imaginstudio.imagetools.pixellab.controls.widgets.section_title" />
+        </LinearLayout>
+        <LinearLayout android:orientation="vertical" android:id="@id/bezier_strokeH" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent" android:layout_marginTop="4.0dp">
+            <view android:id="@id/view5" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_weight="1.0" app:titleName="@string/fill_stroke" class="com.imaginstudio.imagetools.pixellab.controls.widgets.section_title" />
+        </LinearLayout>
+    </LinearLayout>
+    <LinearLayout android:orientation="vertical" android:id="@id/bezierSecondControls" android:visibility="gone" android:layout_width="match_parent" android:layout_height="match_parent">
+        <LinearLayout android:orientation="vertical" android:id="@id/bezierRotateControls" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:orientation="vertical" android:id="@id/bezierScaleControls" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <LinearLayout android:gravity="center" android:layout_gravity="center_horizontal" android:orientation="horizontal" android:layout_width="match_parent" android:layout_height="wrap_content">
+            <ImageButton android:id="@id/bezierActionOK" android:background="@drawable/round_button_style" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="4.0dp" android:src="@drawable/done" />
+            <ImageButton android:id="@id/bezierActionCancel" android:background="@drawable/round_button_style" android:layout_width="40.0dp" android:layout_height="40.0dp" android:layout_margin="4.0dp" android:src="@drawable/cancel" />
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

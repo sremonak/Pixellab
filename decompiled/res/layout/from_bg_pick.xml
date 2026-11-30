@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout android:orientation="vertical" android:background="#212121" android:layout_width="match_parent" android:layout_height="match_parent"
+  xmlns:android="http://schemas.android.com/apk/res/android" xmlns:custom="http://schemas.android.com/apk/res-auto">
+    <LinearLayout android:gravity="center" android:orientation="horizontal" android:id="@id/pickFromBgToolBar" android:background="#3575e0" android:layout_width="match_parent" android:layout_height="45.0dp">
+        <FrameLayout android:layout_width="match_parent" android:layout_height="match_parent" android:layout_weight="1.0">
+            <view android:layout_gravity="center" android:id="@id/pickBgZoomButton" android:layout_width="wrap_content" android:layout_height="wrap_content" class="com.imaginstudio.imagetools.pixellab.controls.widgets.ZoomButton" />
+        </FrameLayout>
+        <ImageButton android:id="@id/pickBg_cancel" android:background="@drawable/top_bar_button" android:padding="4.0dp" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="3.0dp" android:src="@drawable/cancel" android:scaleType="centerInside" />
+        <ImageButton android:id="@id/pickBg_done" android:background="@drawable/top_bar_button" android:padding="4.0dp" android:layout_width="38.0dp" android:layout_height="38.0dp" android:layout_margin="3.0dp" android:src="@drawable/ic_done" android:scaleType="centerInside" />
+    </LinearLayout>
+    <HorizontalScrollView android:background="#263238" android:layout_width="match_parent" android:layout_height="wrap_content" android:fillViewport="true">
+        <com.imaginstudio.imagetools.pixellab.controls.widgets.ImportedImageList android:id="@id/image_list" android:layout_width="wrap_content" android:layout_height="60.0dp" custom:horizontal="true" />
+    </HorizontalScrollView>
+    <FrameLayout android:layout_width="match_parent" android:layout_height="0.0dp" android:layout_weight="1.0">
+        <com.imaginstudio.imagetools.pixellab.controls.widgets.ImageShowPick android:id="@id/colorPickerBg" android:layout_width="match_parent" android:layout_height="match_parent" />
+        <view android:id="@id/pickBgZoom" android:layout_width="wrap_content" android:layout_height="wrap_content" class="com.imaginstudio.imagetools.pixellab.ZoomWidget" />
+    </FrameLayout>
+</LinearLayout>
