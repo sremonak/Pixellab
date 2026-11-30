@@ -15,6 +15,9 @@ on:
     paths:
       - "android-app/**"
       - ".github/workflows/build-apk.yml"
+  release:
+    types:
+      - published
   workflow_dispatch:
     inputs:
       version_name:
@@ -46,8 +49,12 @@ jobs:
           distribution: "temurin"
           java-version: "17"
 
-      - name: Set up Android SDK
-        uses: android-actions/setup-android@v3
+      - name: Verify Built-in Android SDK & Licenses
+        run: |
+          echo "ANDROID_HOME=${ANDROID_HOME}"
+          if [[ -x "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" ]]; then
+            yes | "${ANDROID_HOME}/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
+          fi
 
       - name: Set up Gradle 8.9
         uses: gradle/actions/setup-gradle@v4
@@ -57,7 +64,10 @@ jobs:
       - name: Resolve Version Metadata
         id: meta
         run: |
-          if [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
+          if [[ "${GITHUB_EVENT_NAME}" == "release" && -n "${{ github.event.release.tag_name }}" ]]; then
+            TAG_NAME="${{ github.event.release.tag_name }}"
+            VER_NAME="${TAG_NAME#v}"
+          elif [[ "${GITHUB_REF}" == refs/tags/v* ]]; then
             VER_NAME="${GITHUB_REF#refs/tags/v}"
             TAG_NAME="${GITHUB_REF#refs/tags/}"
           elif [[ -n "${{ inputs.version_name }}" ]]; then
@@ -122,11 +132,11 @@ jobs:
           fi
           mkdir -p dist
           cp "${BUILT_APK}" "dist/${{ steps.meta.outputs.apk_filename }}"
-          APKSIGNER=$(find "${ANDROID_HOME}/build-tools" -name "apksigner" | sort -V | tail -n 1)
+          APKSIGNER=$(find "${ANDROID_HOME}/build-tools" -name "apksigner" 2>/dev/null | sort -V | tail -n 1 || true)
           if [[ -n "${APKSIGNER}" ]]; then
             "${APKSIGNER}" verify --verbose "dist/${{ steps.meta.outputs.apk_filename }}"
           fi
-          sha256sum "dist/${{ steps.meta.outputs.apk_filename }}" > "dist/${{ steps.meta.outputs.apk_filename }}.sha256"
+          (cd dist && sha256sum "${{ steps.meta.outputs.apk_filename }}" > "${{ steps.meta.outputs.apk_filename }}.sha256")
           ls -lh dist/
 
       - name: Upload Signed APK Artifact
@@ -138,8 +148,8 @@ jobs:
             dist/${{ steps.meta.outputs.apk_filename }}.sha256
           retention-days: 90
 
-      - name: Publish GitHub Release
-        if: startsWith(github.ref, 'refs/tags/v') || inputs.publish_release == true
+      - name: Attach APK to GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'release' || inputs.publish_release == true
         uses: softprops/action-gh-release@v2
         with:
           tag_name: ${{ steps.meta.outputs.tag_name }}
