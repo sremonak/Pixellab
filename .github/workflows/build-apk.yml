@@ -121,8 +121,8 @@ jobs:
         working-directory: android-app
         run: |
           set -o pipefail
-          if ! gradle testDebugUnitTest --no-daemon --stacktrace 2>&1 | tee gradle-test.log; then
-            python3 -c 's=open("gradle-test.log",errors="replace").read()[-3500:].replace("%","%25").replace("\r","%0D").replace("\n","%0A"); print("::error title=GradleTestFailure::"+s)'
+          if ! gradle testDebugUnitTest --no-daemon 2>&1 | tee gradle-test.log; then
+            python3 -c 'import glob,xml.etree.ElementTree as ET; m=[f.attrib.get("name","?")+":"+((c.text or c.attrib.get("message",""))[:1200]) for p in glob.glob("**/build/test-results/**/*.xml",recursive=True) for f in ET.parse(p).findall(".//testcase") for c in list(f) if c.tag in ("failure","error")]; s=("\n---\n".join(m) if m else open("gradle-test.log",errors="replace").read()[-3200:])[:3500].replace("%","%25").replace("\r","%0D").replace("\n","%0A"); print("::error title=GradleTestFailure::"+s)'
             exit 1
           fi
 
