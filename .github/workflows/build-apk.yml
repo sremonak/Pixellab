@@ -1,9 +1,10 @@
-name: Android APK Build & Release
+name: Android APK Build, Test & Release
 
 on:
   push:
     branches:
       - main
+      - "arena/**"
     paths:
       - "android-app/**"
       - ".github/workflows/build-apk.yml"
@@ -21,12 +22,12 @@ on:
   workflow_dispatch:
     inputs:
       version_name:
-        description: "Release version name (e.g. 1.1.0)"
+        description: "Release version name (e.g. 2.0.0)"
         required: false
-        default: "1.0.0"
+        default: "2.0.0"
         type: string
       publish_release:
-        description: "Publish a GitHub Release with the built APK?"
+        description: "Publish a GitHub Release with Debug & Signed Release APKs?"
         required: false
         default: false
         type: boolean
@@ -35,8 +36,8 @@ permissions:
   contents: write
 
 jobs:
-  build-apk:
-    name: Build Signed Release APK
+  build-and-test-apk:
+    name: Run Tests & Build Debug + Signed Release APKs
     runs-on: ubuntu-latest
 
     steps:
@@ -74,14 +75,15 @@ jobs:
             VER_NAME="${{ inputs.version_name }}"
             TAG_NAME="v${VER_NAME}"
           else
-            VER_NAME="1.0.0"
-            TAG_NAME="v1.0.0"
+            VER_NAME="2.0.0"
+            TAG_NAME="v2.0.0"
           fi
-          VER_CODE=$((100 + GITHUB_RUN_NUMBER))
+          VER_CODE=$((200 + GITHUB_RUN_NUMBER))
           echo "version_name=${VER_NAME}" >> "$GITHUB_OUTPUT"
           echo "tag_name=${TAG_NAME}" >> "$GITHUB_OUTPUT"
           echo "version_code=${VER_CODE}" >> "$GITHUB_OUTPUT"
-          echo "apk_filename=PixelCraft-Studio-v${VER_NAME}.apk" >> "$GITHUB_OUTPUT"
+          echo "release_apk=PixelCraft-Studio-v${VER_NAME}-release.apk" >> "$GITHUB_OUTPUT"
+          echo "debug_apk=PixelCraft-Studio-v${VER_NAME}-debug.apk" >> "$GITHUB_OUTPUT"
 
       - name: Prepare Release Signing Keystore
         env:
@@ -98,7 +100,7 @@ jobs:
             ALIAS_NAME="${SIGNING_KEY_ALIAS:-pixelcraft_release}"
             KEY_PASS="${SIGNING_KEY_PASS:-${STORE_PASS}}"
           else
-            echo "Generating automatic RSA-2048 signing keystore..."
+            echo "Generating RSA-2048 release signing keystore..."
             STORE_PASS="pixelcraft2026"
             ALIAS_NAME="pixelcraft_release"
             KEY_PASS="pixelcraft2026"
@@ -115,40 +117,61 @@ jobs:
           echo "KEY_ALIAS=${ALIAS_NAME}" >> "$GITHUB_ENV"
           echo "KEY_PASSWORD=${KEY_PASS}" >> "$GITHUB_ENV"
 
-      - name: Build Signed Release APK with Gradle
+      - name: Run Multi-Module Automated Unit & Robolectric Tests
         working-directory: android-app
         run: |
-          gradle assembleRelease \
+          gradle testDebugUnitTest --no-daemon --stacktrace
+
+      - name: Upload JUnit & Robolectric Test Reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: PixelCraft-Test-Reports-v${{ steps.meta.outputs.version_name }}
+          path: |
+            android-app/**/build/reports/tests/**
+            android-app/**/build/test-results/**
+          retention-days: 30
+
+      - name: Build Debug & Signed Release APKs
+        working-directory: android-app
+        run: |
+          gradle assembleDebug assembleRelease \
             -PversionCode="${{ steps.meta.outputs.version_code }}" \
             -PversionName="${{ steps.meta.outputs.version_name }}" \
             --no-daemon --stacktrace
 
-      - name: Package & Verify Signed APK
+      - name: Package & Verify Debug + Signed Release APKs
         run: |
-          BUILT_APK=$(find android-app/app/build/outputs/apk/release -name "*.apk" | head -n 1)
-          if [[ -z "${BUILT_APK}" ]]; then
-            echo "Error: Release APK not found!"
+          REL_APK=$(find android-app/app/build/outputs/apk/release -name "*.apk" | head -n 1)
+          DBG_APK=$(find android-app/app/build/outputs/apk/debug -name "*.apk" | head -n 1)
+          if [[ -z "${REL_APK}" || -z "${DBG_APK}" ]]; then
+            echo "Error: Expected both Debug and Release APKs!"
             exit 1
           fi
           mkdir -p dist
-          cp "${BUILT_APK}" "dist/${{ steps.meta.outputs.apk_filename }}"
+          cp "${REL_APK}" "dist/${{ steps.meta.outputs.release_apk }}"
+          cp "${DBG_APK}" "dist/${{ steps.meta.outputs.debug_apk }}"
           APKSIGNER=$(find "${ANDROID_HOME}/build-tools" -name "apksigner" 2>/dev/null | sort -V | tail -n 1 || true)
           if [[ -n "${APKSIGNER}" ]]; then
-            "${APKSIGNER}" verify --verbose "dist/${{ steps.meta.outputs.apk_filename }}"
+            "${APKSIGNER}" verify --verbose "dist/${{ steps.meta.outputs.release_apk }}"
+            "${APKSIGNER}" verify --verbose "dist/${{ steps.meta.outputs.debug_apk }}"
           fi
-          (cd dist && sha256sum "${{ steps.meta.outputs.apk_filename }}" > "${{ steps.meta.outputs.apk_filename }}.sha256")
+          (cd dist && sha256sum "${{ steps.meta.outputs.release_apk }}" > "${{ steps.meta.outputs.release_apk }}.sha256")
+          (cd dist && sha256sum "${{ steps.meta.outputs.debug_apk }}" > "${{ steps.meta.outputs.debug_apk }}.sha256")
           ls -lh dist/
 
-      - name: Upload Signed APK Artifact
+      - name: Upload Debug & Signed Release APK Artifacts
         uses: actions/upload-artifact@v4
         with:
-          name: ${{ steps.meta.outputs.apk_filename }}
+          name: PixelCraft-Studio-v${{ steps.meta.outputs.version_name }}-APKs
           path: |
-            dist/${{ steps.meta.outputs.apk_filename }}
-            dist/${{ steps.meta.outputs.apk_filename }}.sha256
+            dist/${{ steps.meta.outputs.release_apk }}
+            dist/${{ steps.meta.outputs.release_apk }}.sha256
+            dist/${{ steps.meta.outputs.debug_apk }}
+            dist/${{ steps.meta.outputs.debug_apk }}.sha256
           retention-days: 90
 
-      - name: Attach APK to GitHub Release
+      - name: Attach Debug & Release APKs to GitHub Release
         if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'release' || inputs.publish_release == true
         uses: softprops/action-gh-release@v2
         with:
@@ -156,5 +179,7 @@ jobs:
           name: "PixelCraft Studio ${{ steps.meta.outputs.tag_name }}"
           generate_release_notes: true
           files: |
-            dist/${{ steps.meta.outputs.apk_filename }}
-            dist/${{ steps.meta.outputs.apk_filename }}.sha256
+            dist/${{ steps.meta.outputs.release_apk }}
+            dist/${{ steps.meta.outputs.release_apk }}.sha256
+            dist/${{ steps.meta.outputs.debug_apk }}
+            dist/${{ steps.meta.outputs.debug_apk }}.sha256

@@ -19,7 +19,7 @@ public class ExportFileProvider extends ContentProvider {
         return new Uri.Builder()
                 .scheme("content")
                 .authority(AUTHORITY)
-                .appendPath("exports")
+                .appendPath("shared_exports")
                 .appendPath(file.getName())
                 .build();
     }
@@ -33,8 +33,19 @@ public class ExportFileProvider extends ContentProvider {
         if (getContext() == null || uri == null || uri.getLastPathSegment() == null) {
             throw new FileNotFoundException("Invalid URI");
         }
-        File baseDir = new File(getContext().getCacheDir(), "exports");
-        File candidate = new File(baseDir, uri.getLastPathSegment());
+        String leaf = uri.getLastPathSegment();
+        File sharedDir = new File(getContext().getCacheDir(), "shared_exports");
+        File legacyDir = new File(getContext().getCacheDir(), "exports");
+
+        File candidate = new File(sharedDir, leaf);
+        File baseDir = sharedDir;
+        if (!candidate.exists()) {
+            File alt = new File(legacyDir, leaf);
+            if (alt.exists()) {
+                candidate = alt;
+                baseDir = legacyDir;
+            }
+        }
         try {
             String baseCanon = baseDir.getCanonicalPath();
             String candCanon = candidate.getCanonicalPath();
@@ -80,6 +91,7 @@ public class ExportFileProvider extends ContentProvider {
         String lower = name.toLowerCase();
         if (lower.endsWith(".jpg") || lower.endsWith(".jpeg")) return "image/jpeg";
         if (lower.endsWith(".webp")) return "image/webp";
+        if (lower.endsWith(".pxc")) return "application/zip";
         if (lower.endsWith(".pcs") || lower.endsWith(".json")) return "application/json";
         return "image/png";
     }

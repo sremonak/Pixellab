@@ -2,8 +2,8 @@ plugins {
     id 'com.android.application'
 }
 
-def propVersionCode = project.hasProperty('versionCode') ? project.property('versionCode').toInteger() : 100
-def propVersionName = project.hasProperty('versionName') ? project.property('versionName').toString() : "1.0.0"
+def propVersionCode = project.hasProperty('versionCode') ? project.property('versionCode').toInteger() : 200
+def propVersionName = project.hasProperty('versionName') ? project.property('versionName').toString() : "2.0.0"
 
 def ksFile = System.getenv("KEYSTORE_FILE")
 def ksPass = System.getenv("KEYSTORE_PASSWORD") ?: "pixelcraft2026"
@@ -54,6 +54,13 @@ android {
         targetCompatibility JavaVersion.VERSION_1_8
     }
 
+    testOptions {
+        unitTests {
+            includeAndroidResources = true
+            returnDefaultValues = true
+        }
+    }
+
     lint {
         abortOnError false
         checkReleaseBuilds false
@@ -61,5 +68,13 @@ android {
 }
 
 dependencies {
-    // Pure Android SDK implementation (zero third-party ad or tracking SDKs)
+    implementation project(':core:common')
+    implementation project(':core:designsystem')
+    implementation project(':core:document')
+    implementation project(':core:imageengine')
+    implementation project(':core:rendering')
+    implementation project(':core:storage')
+
+    testImplementation 'junit:junit:4.13.2'
+    testImplementation 'org.robolectric:robolectric:4.12.2'
 }
